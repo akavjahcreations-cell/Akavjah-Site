@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akavjah Creations — 我不會寫程式。</title>
+  <meta name="description" content="Akavjah Creations：一個對寫程式徹底存疑的人留下的開發日誌——從一個空資料夾起步，如今已有四款遊戲登上 App Store，最新的一款是 Super-Spike: Ultimate League。">
+  <link rel="canonical" href="https://www.akavjah.com/zh-hant/">
+  <link rel="alternate" hreflang="en" href="https://www.akavjah.com/en/" />
+  <link rel="alternate" hreflang="fr" href="https://www.akavjah.com/fr/" />
+  <link rel="alternate" hreflang="it" href="https://www.akavjah.com/it/" />
+  <link rel="alternate" hreflang="es" href="https://www.akavjah.com/es/" />
+  <link rel="alternate" hreflang="de" href="https://www.akavjah.com/de/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.akavjah.com/pt/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.akavjah.com/zh/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.akavjah.com/zh-hant/" />
+  <link rel="alternate" hreflang="ja" href="https://www.akavjah.com/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://www.akavjah.com/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.akavjah.com/en/" />
+  <link rel="icon" href="/brand/favicon.ico" sizes="any">
+  <link rel="icon" href="/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+
+  <meta property="og:title" content="Akavjah Creations — 我不會寫程式。">
+  <meta property="og:description" content="Akavjah Creations：一個對寫程式徹底存疑的人留下的開發日誌——從一個空資料夾起步，如今已有四款遊戲登上 App Store，最新的一款是 Super-Spike: Ultimate League。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.akavjah.com/brand/og-homepage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.akavjah.com/brand/og-homepage.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --bg:#0F1424; --ink:#EAEAF2; --muted:#98A0B8; --accent:#FFC85C;
+  --ring:#4A557E; --line:#242C48; --maxw:680px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+    "PingFang TC", "PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,
+    "Apple SD Gothic Neo","Malgun Gothic","Microsoft YaHei",sans-serif;
+  line-height:1.7; font-size:17px;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline; text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:0 22px}
+header.site{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:22px 0 0;
+}
+.brand{display:flex; align-items:center; gap:11px; color:var(--ink)}
+.brand svg{display:block}
+.brand .word{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:600; font-size:12px; letter-spacing:.32em; text-transform:uppercase;
+}
+.sitenav{display:flex; gap:22px; font-size:14.5px}
+.sitenav a{color:var(--muted)}
+.sitenav a:hover{color:var(--accent); text-decoration:none}
+.sitenav a[aria-current="page"]{color:var(--accent); font-weight:600}
+.brand-logo{height:34px; width:auto; display:block; border-radius:8px}
+.crumb{
+  margin:52px 0 10px; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--accent);
+}
+h1{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:700; font-size:clamp(28px,6vw,40px); line-height:1.22;
+  margin:0 0 18px; letter-spacing:.01em;
+}
+.lede{color:var(--muted); font-size:18px; margin:0 0 8px}
+.updated{color:var(--muted); font-size:14px; margin:14px 0 0}
+main{padding-bottom:8px}
+section{margin-top:52px}
+h2{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:600; font-size:20px; margin:0 0 14px; display:flex; align-items:center; gap:10px;
+}
+h2::before{
+  content:""; width:11px; height:11px; border-radius:50%;
+  border:2px solid var(--ring); flex:none;
+  background:radial-gradient(circle at 78% 22%, var(--accent) 0 32%, transparent 34%);
+}
+p{margin:0 0 14px}
+ol,ul{margin:0 0 14px; padding-left:1.4em}
+li{margin:6px 0}
+ol li::marker{color:var(--accent); font-weight:600}
+ul li::marker{color:var(--ring)}
+details{
+  border-top:1px solid var(--line); padding:14px 2px;
+}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{
+  cursor:pointer; font-weight:600; list-style:none;
+  display:flex; justify-content:space-between; align-items:center; gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+"; color:var(--accent); font-weight:600; font-size:18px; flex:none}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 2px; color:var(--muted)}
+.note{color:var(--muted)}
+.contact-card{
+  margin-top:56px; padding:26px 24px; border:1px solid var(--line); border-radius:14px;
+  background:linear-gradient(160deg, rgba(255,200,92,.05), rgba(255,200,92,0) 55%);
+  display:flex; align-items:center; gap:20px; flex-wrap:wrap;
+}
+.contact-card .contact-logo{
+  flex:none; width:128px; height:128px; border-radius:22px; box-shadow:0 8px 22px rgba(0,0,0,.4);
+}
+.contact-card .contact-info{flex:1 1 200px; min-width:0}
+.contact-card .label{
+  font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin:0 0 6px;
+}
+.contact-card a{font-size:19px; font-weight:600; word-break:break-all}
+.contact-card .addr-label{
+  font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:20px 0 6px;
+}
+.contact-card .addr{font-size:14.5px; color:var(--ink); line-height:1.6; margin:0}
+.tm{font-size:.5em; vertical-align:super; margin-left:2px; font-weight:400; letter-spacing:0}
+footer.site{margin-top:56px; padding:26px 0 44px; border-top:1px solid var(--line)}
+.langs{display:flex; flex-wrap:wrap; gap:6px 16px; font-size:14px; margin:0 0 20px}
+.social{display:flex; gap:14px; margin:0 0 18px}
+.social a{color:var(--muted); display:flex; align-items:center}
+.social a:hover{color:var(--accent)}
+.langs a{color:var(--muted)}
+.langs a:hover{color:var(--accent)}
+.langs a[aria-current="true"]{color:var(--accent); font-weight:600; text-decoration:none}
+.copy{color:var(--muted); font-size:13.5px; margin:0}
+.tagline{color:var(--muted); font-size:13.5px; font-style:italic; margin:4px 0 0}
+
+.wrap-wide{max-width:760px}
+nav.top{display:flex; gap:20px; font-size:14px}
+nav.top a{color:var(--muted)}
+nav.top a:hover{color:var(--accent)}
+.hero{padding:72px 0 8px}
+.hero-logo{display:block; width:560px; max-width:88%; height:auto; margin:0 auto 36px; border-radius:32px;
+  box-shadow:0 24px 64px rgba(0,0,0,.5)}
+.hero h1{font-size:clamp(32px,7vw,52px); margin-bottom:22px}
+.hero h1 em{font-style:italic; color:var(--accent)}
+.hero .lede{font-size:18.5px; max-width:620px}
+.ctas{display:flex; flex-wrap:wrap; gap:14px; margin:26px 0 0}
+.btn{display:inline-block; padding:12px 20px; border-radius:10px; font-weight:600; font-size:15.5px}
+.btn.primary{background:var(--accent); color:#181302}
+.btn.primary:hover{text-decoration:none; filter:brightness(1.07)}
+.btn.ghost{border:1px solid var(--ring); color:var(--ink)}
+.btn.ghost:hover{text-decoration:none; border-color:var(--accent); color:var(--accent)}
+.steps{display:flex; flex-wrap:wrap; gap:8px 22px; margin:48px 0 0; padding:18px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.steps span{font-size:13px; color:var(--muted); letter-spacing:.04em}
+.steps b{color:var(--accent); font-family:"Chakra Petch",sans-serif; font-weight:700; margin-right:7px}
+.eyebrow{font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin:0 0 10px}
+section.block{margin-top:84px}
+section.block h2{font-size:clamp(21px,4vw,27px); line-height:1.4; display:block}
+section.block h2::before{display:none}
+.logline{border-left:2px solid var(--line); padding:0 0 30px 24px; position:relative}
+.logline:last-child{padding-bottom:6px}
+.logline::before{content:""; position:absolute; left:-7px; top:4px; width:12px; height:12px; border-radius:50%;
+  background:var(--bg); border:2px solid var(--ring)}
+.logline .day{font-family:"Chakra Petch",sans-serif; font-weight:700; font-size:13px; letter-spacing:.14em;
+  color:var(--accent); text-transform:uppercase}
+.logline p{margin:6px 0 8px}
+.logline .tag{font-size:13px; color:var(--muted); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.stats{display:flex; flex-wrap:wrap; gap:14px; margin:26px 0}
+.stat{flex:1 1 150px; border:1px solid var(--line); border-radius:14px; padding:18px 16px; text-align:center}
+.stat b{display:block; font-family:"Chakra Petch",sans-serif; font-weight:700; font-size:38px; color:var(--accent); line-height:1.1}
+.stat span{font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.status-pill{display:inline-block; margin-top:8px; padding:7px 14px; border:1px solid var(--ring); border-radius:999px;
+  font-size:13.5px; color:var(--muted)}
+a.status-pill:hover,a.status-pill:focus-visible{color:var(--accent); border-color:var(--accent); text-decoration:none}
+.roadmap{display:flex; flex-direction:column; gap:10px; margin-top:22px}
+.roadmap span{border:1px solid var(--line); border-radius:12px; padding:13px 16px; font-size:15px}
+.next-game{margin-top:26px}
+.next-game p{margin:0}
+.roadmap span:first-child{border-color:var(--ring); color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap wrap-wide">
+  <header class="site">
+    <a class="brand" href="#top"><img class="brand-logo" src="/brand/logo-small.png" alt="Akavjah Creations"><span class="word">Akavjah Creations<sup class="tm">™</sup></span></a>
+    <nav class="sitenav"><a href="/zh-hant/" aria-current="page">首頁</a><a href="/games/zh-hant/">遊戲</a><a href="/support/zh-hant/">支援</a><a href="/privacy/zh-hant/">隱私權政策</a></nav>
+  </header>
+  <main id="top">
+    <div class="hero" id="story">
+      <img class="hero-logo" src="/brand/logo-full.png" alt="Akavjah Creations">
+      <p class="eyebrow">Akavjah Creations / 起點紀錄</p>
+      <h1>我從沒寫過一行程式碼。<em>但我還是做出了一款遊戲。</em></h1>
+      <p class="lede">不久前，我根本不相信 AI 真能做出夠精緻、可以正式發布的東西——不是展示品，不是原型，而是一款真正上架的應用程式。後來我決定用最笨的方法親自驗證——一句提示詞、一次當機、一回抓蟲，一步一步來——看看一個從沒寫過程式的人，能不能在短短六天裡，從一個空資料夾走到一個真正的 Apple 開發者帳號。</p>
+      <div class="ctas">
+        <a class="btn primary" href="#game">看看 Mad Orbit Dash →</a>
+        <a class="btn ghost" href="#log">閱讀開發日誌</a>
+      </div>
+      <div class="steps"><span><b>1</b>懷疑論者</span><span><b>2</b>第一句提示詞</span><span><b>3</b>第一次真正的當機</span><span><b>4</b>終於到第 50 關</span><span><b>5</b>已在 App Store 上架</span></div>
+    </div>
+
+    <section class="block">
+      <p class="eyebrow">我為什麼不信</p>
+      <h2>「我用 AI 做了一個 App」這類貼文我看過上百篇。絕大多數只是展示品。沒有一個是真的能下載的東西。</h2>
+      <p>我不是開發者。我不懂 Swift，不懂 Xcode，直到不久前我都說不清「build target」是什麼。我在網路上看到的每一個「vibe coding」故事，都停在一張漂亮的截圖上——沒有一個真正經得起實機、真正的 App Store 審查，或是一個真人玩家用誰也沒料到的方式狂點螢幕的考驗。</p>
+      <p>於是我挑了一個點子：小到做得完，又刁鑽到足以暴露這套方法的每一個弱點——一款單指點擊的街機遊戲，一顆小球繞著中心旋轉，你要從不斷收縮的圓環缺口中鑽過去。描述起來很簡單，要做對卻極難——碰撞必須精準，難度必須公平地遞增，而只要有一格畫面出錯，這一局就結束了。</p>
+    </section>
+
+    <section class="block" id="log">
+      <p class="eyebrow">真實的開發日誌</p>
+      <h2>不加修飾，只依序記錄發生了什麼。</h2>
+      <div style="margin-top:26px">
+      <div class="logline"><span class="day">週六</span><p>從零開始。我用白話描述了這款遊戲——一顆小球繞著中心旋轉，從不斷收縮的圓環缺口裡穿過去——然後親眼看著它第一次跑了起來。</p><span class="tag">第一次建置編譯成功 · 我自己也不敢相信</span></div>
+      <div class="logline"><span class="day">週六</span><p>吃了虧才明白，「看起來對」和「真的對」是兩回事。碰撞必須在整個重疊區域內持續偵測——而不是每一格畫面只檢查一次——否則肉眼看得到的擦撞都不算命中。</p><span class="tag">GameEngine.swift · 重寫碰撞偵測</span></div>
+      <div class="logline"><span class="day">週日</span><p>做了一個「展示模式」，讓遊戲自己玩自己，去壓力測試那些我手動根本到不了的關卡難度。結果它總是很可疑地死在終點線前。</p><span class="tag">加入自動遊玩 · 記下一個神祕的 bug</span></div>
+      <div class="logline"><span class="day">週一</span><p>追著這個 bug 翻了 33 輪主控台日誌，才終於找到它：遊戲讓小球穿過了閘口，卻悄悄忘了它在下一格畫面仍然可能會死。修好了。展示模式終於打到了最高關。</p><span class="tag">33 份日誌檔案 · 一個真正的根本原因</span></div>
+      <div class="logline"><span class="day">週二</span><p>親手創作並剪輯了原創音樂和音效——細到為點擊音效單獨擷取一段 0.35 秒的「啵」聲，免得它帶出回音。</p><span class="tag">音訊打磨 · sfx_tap.wav，第 6 版</span></div>
+      <div class="logline"><span class="day">週三</span><p>註冊了一個真正的 Apple 開發者帳號，並通過了審核。</p><span class="tag">開發者帳號 · 已核准</span></div>
+      <div class="logline"><span class="day">週四</span><p>第六天：Mad Orbit Dash 於 7 月 31 日提交給 Apple。被退回過一次——版面在 iPad Air 11 吋和 iPhone 17 Pro Max 的螢幕上顯得擁擠——於是修正後才真正成功上架，隨後又推出第二版，新增教學、新增 7 種語言，以及可免費試玩到第 15 關的體驗。</p><span class="tag">狀態：已上架 · 第二版已發布</span></div>
+      </div>
+    </section>
+
+    <section class="block" id="game">
+      <p class="eyebrow">遊戲本身</p>
+      <h2>Mad Orbit Dash</h2>
+      <p>點一下，環繞方向就反轉。操作方式就這麼多。你存活得越久，圓環收縮得越快，缺口越窄，到了第 40 關左右，整個局面都在跟你作對。它刻意做得很小——小到每一處毛邊都得由我自己去發現、去修。</p>
+      <div class="stats"><div class="stat"><b>50</b><span>個等你破的關卡</span></div><div class="stat"><b>1</b><span>種操作：點一下</span></div><div class="stat"><b>0</b><span>行程式碼是我親手寫的</span></div></div>
+      <a class="btn primary" href="/games/zh-hant/">查看所有遊戲 →</a>
+      <a class="status-pill" style="margin-left:12px" href="https://apps.apple.com/app/mad-orbit-dash/id6796168613" target="_blank" rel="noopener">已在 App Store 上架 · 第二版</a>
+    </section>
+
+    <section class="block" id="more-games">
+      <p class="eyebrow">後來的故事</p>
+      <h2>一款遊戲，變成了四款。</h2>
+      <div class="next-game"><p><strong>Fool Me Once.</strong> 100 個關卡，每關只有一條指令，而每一關都專門設計來誘你犯錯。反義詞、雙重否定、會騙人的顏色。讀得要快，想得要更快，別被同一招騙兩次。</p><a class="status-pill" href="https://apps.apple.com/app/fool-me-once-trap-game/id6800496615" target="_blank" rel="noopener">已在 App Store 上架</a></div>
+      <div class="next-game"><p><strong>Memory Castle: Mind Palace.</strong> 一款以「位置記憶法」為核心的記憶遊戲——記憶冠軍們使用的古老「記憶宮殿」技巧。走過 20 個插畫風格的房間，記住每件物品擺放的位置，再憑記憶把每個房間還原。</p><a class="status-pill" href="https://apps.apple.com/app/memory-castle-mind-palace/id6819114213" target="_blank" rel="noopener">已在 App Store 上架</a></div>
+      <div class="next-game"><p><strong>Super-Spike: Ultimate League.</strong> 節奏飛快、畫面炫目的 2v2 沙灘排球。抓準每一次救球、舉球和扣球的時機，施展電影級必殺技，轉戰六座海灘，一路征戰 Ultimate League——從夕陽海灣，直到極光峽灣的北極光之下。</p><a class="status-pill" href="https://apps.apple.com/app/super-spike-ultimate-league/id6822117803" target="_blank" rel="noopener">已在 App Store 上架</a></div>
+    </section>
+
+
+    <section class="block">
+      <p class="eyebrow">接下來</p>
+      <h2>四款遊戲已上架。何必就此止步？</h2>
+      <p>Mad Orbit Dash 是一次概念驗證：一個毫無程式背景的人，可以在六天裡把一個點子從空資料夾一路帶到送審上架。它上架了，隨後又更新推出教學、新增 7 種語言，以及可免費試玩到第 15 關的體驗。Fool Me Once 緊接在後，於 8 月 24 日上架；Memory Castle 於 10 月 14 日上架；2v2 沙灘排球遊戲 Super-Spike: Ultimate League 則於 11 月 8 日上架。更多遊戲也已經在開發中。</p>
+      <div class="roadmap"><span>Mad Orbit Dash — 已上架，第二版</span><span>Fool Me Once — 已上架</span><span>Memory Castle — 已上架</span><span>Super-Spike: Ultimate League — 已上架</span><span>更多遊戲 — 開發中</span></div>
+    </section>
+
+    <div class="contact-card">
+      <div class="contact-info">
+        <p class="label">聯絡方式</p>
+        <a href="mailto:akavjahcreations@gmail.com">akavjahcreations@gmail.com</a>
+      <p class="addr-label">郵寄地址</p>
+      <p class="addr">Akavjah Creations<br>PO Box 220300<br>Chantilly, VA 20153<br>United States</p>
+      </div>
+      <img class="contact-logo" src="/brand/logo-small.png" alt="Akavjah Creations">
+    </div>
+  </main>
+  <footer class="site">
+    <div class="social"><a href="https://www.instagram.com/akavjahcreations" aria-label="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a><a href="https://youtube.com/@akavjahcreations" aria-label="YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1EWzXR3XZo/" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M14 8h-1.5a2 2 0 0 0-2 2v2H8v2h2.5v6h2v-6H15l.4-2h-2.9v-1.5a.5.5 0 0 1 .5-.5H14z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@akavjah.creations" aria-label="TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M13 7v7.3a2.3 2.3 0 1 1-1.8-2.24V7H13z" fill="currentColor" stroke="none"/><path d="M13 7c.3 1.5 1.5 2.5 3 2.7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    <nav class="langs" aria-label="Languages"><a href="../en/" lang="en" hreflang="en">English</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav>
+    <p class="copy">© 2026 Akavjah Creations<sup class="tm">™</sup></p>
+    <p class="tagline">出自一位曾經的懷疑論者之手，一句句提示詞打磨而成。</p>
+  </footer>
+</div>
+</body>
+</html>
