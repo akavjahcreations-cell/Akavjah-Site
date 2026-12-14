@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clearsum-Benutzerhandbuch — Hilfe für Mac, iPhone und iPad</title>
+  <meta name="description" content="Hilfe zu Clearsum, Schritt für Schritt: Konten, Kontobuch, Abgleich, Kategorien, Rechnungen, Erinnerungen, Trends, Steuerbericht, Import, iCloud, Backups und mehr.">
+  <link rel="canonical" href="https://www.akavjah.com/support/clearsum/de/">
+  <link rel="alternate" hreflang="en" href="https://www.akavjah.com/support/clearsum/en/" />
+  <link rel="alternate" hreflang="fr" href="https://www.akavjah.com/support/clearsum/fr/" />
+  <link rel="alternate" hreflang="it" href="https://www.akavjah.com/support/clearsum/it/" />
+  <link rel="alternate" hreflang="es" href="https://www.akavjah.com/support/clearsum/es/" />
+  <link rel="alternate" hreflang="de" href="https://www.akavjah.com/support/clearsum/de/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.akavjah.com/support/clearsum/pt/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.akavjah.com/support/clearsum/zh/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.akavjah.com/support/clearsum/zh-hant/" />
+  <link rel="alternate" hreflang="ja" href="https://www.akavjah.com/support/clearsum/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://www.akavjah.com/support/clearsum/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.akavjah.com/support/clearsum/en/" />
+  <link rel="icon" href="/brand/favicon.ico" sizes="any">
+  <link rel="icon" href="/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <!-- TODO(launch): Smart App Banner. clearsum_launch.py turns this on with the real ID. -->
+  <!--CS-BANNER <meta name="apple-itunes-app" content="app-id=APP_ID_TODO"> CS-BANNER-->
+  <meta property="og:title" content="Clearsum-Benutzerhandbuch — Hilfe für Mac, iPhone und iPad">
+  <meta property="og:description" content="Hilfe zu Clearsum, Schritt für Schritt: Konten, Kontobuch, Abgleich, Kategorien, Rechnungen, Erinnerungen, Trends, Steuerbericht, Import, iCloud, Backups und mehr.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.akavjah.com/support/clearsum/de/">
+  <meta property="og:image" content="https://www.akavjah.com/applications/clearsum/media/og-clearsum-de.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.akavjah.com/applications/clearsum/media/og-clearsum-de.jpg">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akavjah Creations", "item": "https://www.akavjah.com/"}, {"@type": "ListItem", "position": 2, "name": "Support", "item": "https://www.akavjah.com/support/de/"}, {"@type": "ListItem", "position": 3, "name": "Clearsum", "item": "https://www.akavjah.com/support/clearsum/de/"}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --bg:#0F1424; --ink:#EAEAF2; --muted:#98A0B8; --accent:#FFC85C;
+  --ring:#4A557E; --line:#242C48; --maxw:680px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+    "PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,
+    "Apple SD Gothic Neo","Malgun Gothic","Microsoft YaHei",sans-serif;
+  line-height:1.7; font-size:17px;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline; text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:0 22px}
+header.site{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:22px 0 0;
+}
+.brand{display:flex; align-items:center; gap:11px; color:var(--ink)}
+.brand svg{display:block}
+.brand .word{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:600; font-size:12px; letter-spacing:.32em; text-transform:uppercase;
+}
+.sitenav{display:flex; gap:22px; font-size:14.5px}
+.sitenav a{color:var(--muted)}
+.sitenav a:hover{color:var(--accent); text-decoration:none}
+.sitenav a[aria-current="page"]{color:var(--accent); font-weight:600}
+.brand-logo{height:34px; width:auto; display:block; border-radius:8px}
+.crumb{
+  margin:52px 0 10px; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--accent);
+}
+h1{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:700; font-size:clamp(28px,6vw,40px); line-height:1.22;
+  margin:0 0 18px; letter-spacing:.01em;
+}
+.lede{color:var(--muted); font-size:18px; margin:0 0 8px}
+.updated{color:var(--muted); font-size:14px; margin:14px 0 0}
+main{padding-bottom:8px}
+section{margin-top:52px}
+h2{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:600; font-size:20px; margin:0 0 14px; display:flex; align-items:center; gap:10px;
+}
+h2::before{
+  content:""; width:11px; height:11px; border-radius:50%;
+  border:2px solid var(--ring); flex:none;
+  background:radial-gradient(circle at 78% 22%, var(--accent) 0 32%, transparent 34%);
+}
+p{margin:0 0 14px}
+ol,ul{margin:0 0 14px; padding-left:1.4em}
+li{margin:6px 0}
+ol li::marker{color:var(--accent); font-weight:600}
+ul li::marker{color:var(--ring)}
+details{
+  border-top:1px solid var(--line); padding:14px 2px;
+}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{
+  cursor:pointer; font-weight:600; list-style:none;
+  display:flex; justify-content:space-between; align-items:center; gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+"; color:var(--accent); font-weight:600; font-size:18px; flex:none}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 2px; color:var(--muted)}
+.note{color:var(--muted)}
+.contact-card{
+  margin-top:56px; padding:26px 24px; border:1px solid var(--line); border-radius:14px;
+  background:linear-gradient(160deg, rgba(255,200,92,.05), rgba(255,200,92,0) 55%);
+  display:flex; align-items:center; gap:20px; flex-wrap:wrap;
+}
+.contact-card .contact-logo{
+  flex:none; width:128px; height:128px; border-radius:22px; box-shadow:0 8px 22px rgba(0,0,0,.4);
+}
+.contact-card .contact-info{flex:1 1 200px; min-width:0}
+.contact-card .label{
+  font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin:0 0 6px;
+}
+.contact-card a{font-size:19px; font-weight:600; word-break:break-all}
+.contact-card .addr-label{
+  font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:20px 0 6px;
+}
+.contact-card .addr{font-size:14.5px; color:var(--ink); line-height:1.6; margin:0}
+.tm{font-size:.5em; vertical-align:super; margin-left:2px; font-weight:400; letter-spacing:0}
+footer.site{margin-top:56px; padding:26px 0 44px; border-top:1px solid var(--line)}
+.langs{display:flex; flex-wrap:wrap; gap:6px 16px; font-size:14px; margin:0 0 20px}
+.social{display:flex; gap:14px; margin:0 0 18px}
+.social a{color:var(--muted); display:flex; align-items:center}
+.social a:hover{color:var(--accent)}
+.langs a{color:var(--muted)}
+.langs a:hover{color:var(--accent)}
+.langs a[aria-current="true"]{color:var(--accent); font-weight:600; text-decoration:none}
+.copy{color:var(--muted); font-size:13.5px; margin:0}
+.tagline{color:var(--muted); font-size:13.5px; font-style:italic; margin:4px 0 0}
+
+/* Clearsum pages — sits on the site's shared base styles.
+   VOICE  calm, premium, plain words; money without anxiety.
+   IDEA   a clean register page: ruled lines, right-aligned figures, one running total.
+   COLOUR the site's night navy and gold chrome; Clearsum's own blue for the app.
+   TYPE   site wordmark/nav as-is; Clearsum headings in the system face (SF Pro on Apple devices).
+   LAYOUT wider 1080px column for the product page; text stays under ~70 characters. */
+:root{--app:#7EA2FF; --app-strong:#3D6BF2; --app-soft:rgba(126,162,255,.10); --card:#151B30; color-scheme:dark}
+header.site{flex-wrap:wrap; row-gap:12px}
+.sitenav{flex-wrap:wrap; gap:6px 18px}
+.wrap-app{max-width:1080px}
+.cs-sys{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","PingFang TC","Hiragino Sans","Apple SD Gothic Neo","Microsoft YaHei",sans-serif}
+.cs h1,.cs h2,.cs h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","PingFang TC","Hiragino Sans","Apple SD Gothic Neo","Microsoft YaHei",sans-serif; letter-spacing:-.01em}
+.cs h2::before{display:none}
+.cs section{margin-top:0}
+.kicker{color:var(--app); font-weight:600; font-size:15px; margin:0 0 10px}
+.cs-hero{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:48px; align-items:center; padding:64px 0 24px}
+.cs-hero h1{font-size:clamp(34px,5.4vw,56px); line-height:1.06; margin:0 0 20px; text-wrap:balance}
+.cs-hero .lede{font-size:18.5px; color:var(--muted); max-width:34em}
+/* App icon: the 512 px art already has the rounded-square shape (≈22.4% corners) inside a
+   transparent ~10% margin, so the shadow follows the shape (drop-shadow) and a negative left
+   margin lines the visible icon up with the text column. */
+.cs-app-id{display:flex; align-items:center; gap:12px; margin:0 0 26px}
+.cs-app-id img,.cs-title img,.app-card img{flex:none; display:block; filter:drop-shadow(0 10px 22px rgba(0,0,0,.5)) drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+.cs-app-id img{width:168px; height:168px; margin-left:-16px}
+.cs-app-id b{display:block; font-size:32px; line-height:1.15; letter-spacing:-.01em}
+.cs-app-id span{color:var(--muted); font-size:15px}
+.cs-title{display:flex; align-items:center; gap:10px; margin:0 0 16px}
+.cs-title img{width:96px; height:96px; margin-left:-9px}
+.cs-title h1{margin:0!important; min-width:0}
+.cs-cta{display:flex; flex-wrap:wrap; align-items:center; gap:14px 20px; margin:28px 0 0}
+.cs-soon{display:inline-flex; align-items:center; gap:10px; margin:0; padding:11px 18px; border-radius:12px;
+  border:1px solid var(--app); color:var(--ink); font-weight:600; font-size:15.5px; background:var(--app-soft)}
+.cs-soon svg{flex:none; color:var(--app)}
+.cs-badge img{height:54px; width:auto; display:block}
+.cs-more{font-weight:600}
+.cs-fine{color:var(--muted); font-size:14px; margin:14px 0 0}
+.cs-hero-media{position:relative; padding-bottom:36px}
+.cs-hero-media .mac{width:100%; height:auto; display:block; border-radius:12px; box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.cs-hero-media .phone{position:absolute; right:-10px; bottom:0; width:27%; height:auto; border-radius:22px;
+  box-shadow:0 20px 44px rgba(0,0,0,.6); border:1px solid var(--line)}
+.cs-trust{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:44px 0 0;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.cs-trust div{padding:20px 18px 20px 0}
+.cs-trust div+div{padding-left:18px; border-left:1px solid var(--line)}
+.cs-trust b{display:block; font-size:16px}
+.cs-trust span{color:var(--muted); font-size:14px; line-height:1.5; display:block; margin-top:2px}
+.cs-feature{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:56px; align-items:center; margin-top:110px}
+.cs-feature.flip .cs-copy{order:2}
+.cs-feature h2,.cs-band h2{font-size:clamp(26px,3.6vw,38px); line-height:1.12; margin:0 0 16px; display:block; text-wrap:balance}
+.cs-copy p{color:var(--muted)}
+.cs-copy p strong{color:var(--ink)}
+.cs-copy ul{color:var(--muted)}
+.cs-figure{margin:0}
+.cs-figure img{width:100%; height:auto; display:block; border-radius:14px; box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.cs-figure.phone{max-width:260px; margin:0 auto}
+.cs-figure.phone img{border-radius:30px; border:1px solid var(--line)}
+.cs-note{font-size:14px; color:var(--muted); border-left:2px solid var(--app); padding-left:12px; margin-top:16px}
+.cs-extras{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:28px}
+.cs-extras div{border:1px solid var(--line); border-radius:14px; padding:18px 18px 16px; background:var(--card)}
+.cs-extras b{display:block; margin-bottom:4px}
+.cs-extras span{color:var(--muted); font-size:14.5px; line-height:1.5}
+.cs .cs-band{margin-top:110px}
+.cs-band>p{color:var(--muted); max-width:44em}
+.keys{width:100%; border-collapse:collapse; margin:22px 0 8px; font-size:15.5px}
+.keys th{text-align:left; font-size:13px; color:var(--muted); font-weight:600; padding:0 12px 8px 0; border-bottom:1px solid var(--line)}
+.keys td{padding:11px 12px 11px 0; border-bottom:1px solid var(--line); vertical-align:top}
+.keys td:first-child{white-space:nowrap; width:1%}
+kbd{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; font-size:14px; display:inline-block; min-width:1.7em;
+  text-align:center; padding:2px 7px; border:1px solid var(--ring); border-bottom-width:2px; border-radius:6px; color:var(--ink); background:var(--card)}
+.cs-mac{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:48px; align-items:start; margin-top:30px}
+.checks{list-style:none; padding:0; margin:18px 0 0}
+.checks li{position:relative; padding-left:28px; margin:10px 0; color:var(--muted)}
+.checks li strong{color:var(--ink)}
+.checks li::before{content:""; position:absolute; left:2px; top:.5em; width:12px; height:7px; border-left:2px solid var(--app);
+  border-bottom:2px solid var(--app); transform:rotate(-45deg)}
+.plans{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin-top:28px}
+.plan{border:1px solid var(--line); border-radius:18px; padding:26px 24px; background:var(--card); display:flex; flex-direction:column}
+.plan.pro{border-color:var(--app); box-shadow:0 0 0 1px var(--app) inset}
+.plan h3{font-size:21px; margin:0}
+.plan .price{font-size:30px; font-weight:700; margin:10px 0 2px; line-height:1.2}
+.plan .price small{font-size:15px; font-weight:500; color:var(--muted)}
+.plan .sub{color:var(--muted); font-size:14.5px; margin:0}
+.plan .tag{display:inline-block; margin-top:10px; padding:4px 10px; border-radius:999px; background:var(--app-soft);
+  color:var(--app); font-size:13.5px; font-weight:600; align-self:flex-start}
+.cs-small{color:var(--muted); font-size:14px; margin-top:18px}
+.cs-faq{max-width:760px}
+.cs-final{margin-top:110px; padding:44px 36px; border-radius:22px; border:1px solid var(--line);
+  background:linear-gradient(150deg, rgba(126,162,255,.14), rgba(126,162,255,0) 60%), var(--card); text-align:center}
+.cs-final h2{font-size:clamp(26px,3.6vw,36px); margin:0 0 10px; display:block}
+.cs-final p{color:var(--muted); margin:0 auto; max-width:34em}
+.cs-final .cs-cta{justify-content:center}
+.ph-note{font-size:12.5px; color:var(--muted); margin:8px 0 0; text-align:center}
+@media (max-width:860px){
+  .cs-hero,.cs-feature,.cs-mac{grid-template-columns:minmax(0,1fr); gap:30px}
+  .cs-feature.flip .cs-copy{order:0}
+  .cs-feature{margin-top:80px}
+  .cs-trust,.cs-extras{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cs-trust div:nth-child(3){padding-left:0; border-left:0}
+  .cs-trust div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:560px){
+  .plans,.cs-extras{grid-template-columns:minmax(0,1fr)}
+  .cs-trust{grid-template-columns:minmax(0,1fr)}
+  .cs-trust div,.cs-trust div+div{padding-left:0; border-left:0}
+  .cs-trust div+div{border-top:1px solid var(--line)}
+  .cs-final{padding:32px 20px}
+  .cs-hero-media .phone{right:0}
+  .cs-app-id img{width:120px; height:120px; margin-left:-12px}
+  .cs-app-id b{font-size:28px}
+}
+@media (max-width:420px){
+  .cs-title img{width:80px; height:80px; margin-left:-8px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important; scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* Applications hub */
+.hub-h1{margin-top:64px}
+.apps-intro{color:var(--muted); font-size:16px; margin:10px 0 0; max-width:36em}
+.app-cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:18px; margin-top:32px}
+.app-card{min-width:0; padding:24px; border:1px solid var(--line); border-radius:16px; display:flex; flex-direction:column; gap:10px;
+  color:var(--ink); text-decoration:none; transition:border-color .15s}
+a.app-card:hover,a.app-card:focus-visible{border-color:var(--app); text-decoration:none}
+.app-card img{width:120px; height:120px; margin:-6px 0 -4px -12px}
+.app-card .a-name{font-family:"Chakra Petch",sans-serif; font-weight:700; font-size:20px}
+.app-card .a-blurb{color:var(--muted); font-size:14.5px; line-height:1.5}
+.app-card .a-plat{color:var(--muted); font-size:13.5px}
+.app-card .a-soon{margin-top:6px; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:600}
+.app-card .a-cta{margin-top:auto; color:var(--accent); font-weight:600; font-size:15px}
+.app-card.later{border-style:dashed; border-color:var(--ring); align-items:center; justify-content:center; text-align:center;
+  color:var(--muted); font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; font-weight:600}
+.apps-promise{margin-top:48px; color:var(--muted); font-size:15px; max-width:40em}
+/* User guide */
+.guide-top{padding:56px 0 8px; max-width:760px}
+.guide-top h1{font-size:clamp(32px,5vw,46px); line-height:1.08; margin:0 0 16px}
+.guide-tools{display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center; margin:26px 0 0; padding:16px 0;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.guide-tools label{font-size:14px; color:var(--muted)}
+.guide-search{flex:1 1 260px; display:flex; align-items:center; gap:10px}
+.guide-search input{flex:1; min-width:0; font:inherit; font-size:16px; color:var(--ink); background:var(--card);
+  border:1px solid var(--ring); border-radius:10px; padding:10px 12px}
+.guide-search input:focus-visible{outline:2px solid var(--app); outline-offset:2px}
+.seg{display:inline-flex; border:1px solid var(--ring); border-radius:10px; overflow:hidden}
+.seg button{font:inherit; font-size:14px; color:var(--muted); background:transparent; border:0; padding:9px 14px; min-height:40px; cursor:pointer}
+.seg button+button{border-left:1px solid var(--ring)}
+.seg button[aria-pressed="true"]{background:var(--app-soft); color:var(--ink); font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--app); outline-offset:-2px}
+.guide{display:grid; grid-template-columns:230px minmax(0,1fr); gap:48px; margin-top:34px; align-items:start}
+.toc{position:sticky; top:20px; max-height:calc(100vh - 40px); overflow:auto; font-size:14.5px; padding-right:6px}
+.toc summary{font-weight:600; margin-bottom:6px}
+.toc ol{list-style:none; padding:0; margin:0}
+.toc li{margin:0}
+.toc a{display:block; color:var(--muted); padding:5px 0; line-height:1.35}
+.toc a:hover{color:var(--accent); text-decoration:none}
+.guide-body{max-width:740px}
+.guide-body>section{margin-top:0; padding-top:30px; border-top:1px solid var(--line); margin-bottom:34px}
+.guide-body>section:first-of-type{border-top:0; padding-top:0}
+.guide-body h2{font-size:clamp(23px,3vw,28px); margin:0 0 12px; display:block}
+.guide-body h3{font-size:18px; margin:26px 0 8px}
+.guide-body p,.guide-body li{color:#C9CDDB}
+.guide-body strong{color:var(--ink)}
+.guide-body ol{padding-left:1.5em}
+.os{border:1px solid var(--line); border-radius:12px; padding:12px 16px 4px; margin:12px 0 14px; background:var(--card)}
+.os>.os-label{font-size:13px; font-weight:700; color:var(--app); margin:0 0 4px}
+.os ol,.os ul{margin-bottom:8px}
+.ui{font-weight:600; color:var(--ink)}
+.tip{border-left:2px solid var(--app); padding:2px 0 2px 14px; color:var(--muted)!important; margin:14px 0}
+.shot{margin:16px 0 18px}
+.shot img{display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--line)}
+.shot.narrow img{max-width:280px; border-radius:24px}
+.shot figcaption{font-size:13px; color:var(--muted); margin:8px 0 0}
+/* Mac + iPhone/iPad pair: flex-grow = each image's aspect ratio, so both shots come out about
+   the same height side by side (Mac wider, phone narrower); stacked, Mac first, on narrow screens.
+   The device filter hides one figure and the other takes the row. */
+.shot-pair{display:flex; gap:20px; align-items:flex-start; margin:16px 0 18px}
+.shot-pair .shot{margin:0; min-width:0; flex:1.6 1 0}
+.shot-pair .shot.narrow{flex:.46 1 0}
+.shot-pair .shot.tablet{flex:1.333 1 0}
+.shot-pair .shot.narrow img{border-radius:18px}
+@media (max-width:600px){
+  .shot-pair{flex-direction:column; gap:16px}
+  .shot-pair .shot,.shot-pair .shot.narrow,.shot-pair .shot.tablet{flex:none; width:100%}
+  .shot-pair .shot.narrow img{border-radius:24px}
+}
+.limits{width:100%; border-collapse:collapse; font-size:15px; margin:12px 0 16px}
+.limits th,.limits td{text-align:left; padding:9px 10px 9px 0; border-bottom:1px solid var(--line); vertical-align:top}
+.limits th{font-size:13px; color:var(--muted); font-weight:600}
+.limits td{color:#C9CDDB}
+.no-results{display:none; color:var(--muted); padding:20px 0}
+.toplink{font-size:14px; margin:8px 0 0}
+html[data-os="touch"] [data-os="mac"], html[data-os="mac"] [data-os="touch"]{display:none}
+.search-hidden{display:none!important}
+mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padding:0 1px}
+@media (max-width:860px){
+  .guide{grid-template-columns:minmax(0,1fr); gap:10px}
+  .toc{position:static; max-height:none; border:1px solid var(--line); border-radius:12px; padding:12px 16px}
+}
+@media (max-width:600px){
+  .limits{font-size:13.5px}
+  .keys{font-size:14.5px}
+  .keys td:first-child{white-space:normal; width:auto}
+  .keys td:has(kbd){white-space:nowrap; width:1%}
+}
+/* A screenshot's <picture> wrapper takes no box of its own: the img inside keeps every layout rule. */
+.cs picture{display:contents}
+/* Partner Sharing: before screen → what happens in between → after screen. */
+.cs-share{margin-top:110px}
+.cs-share .cs-copy{max-width:44em}
+.cs-share-strip{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr); gap:36px; align-items:center; margin-top:34px}
+.cs-share-strip figcaption{text-align:center; color:var(--muted); font-size:14px; margin-top:12px}
+.cs-share-steps{list-style:none; counter-reset:step; padding:0; margin:0; display:flex; flex-direction:column; gap:22px}
+.cs-share-steps li{counter-increment:step; position:relative; padding:14px 16px 14px 58px; border:1px solid var(--line);
+  border-radius:14px; background:var(--card)}
+.cs-share-steps li::before{content:counter(step); position:absolute; left:16px; top:14px; width:28px; height:28px; border-radius:50%;
+  background:var(--app-strong); color:#fff; font-weight:700; font-size:14px; line-height:28px; text-align:center}
+.cs-share-steps li+li::after{content:""; position:absolute; left:29px; top:-22px; width:2px; height:22px; background:var(--app); opacity:.6}
+.cs-share-steps b{display:block; font-size:15.5px}
+.cs-share-steps span{display:block; color:var(--muted); font-size:14px; line-height:1.5; margin-top:2px}
+@media (max-width:860px){
+  .cs-share{margin-top:80px}
+  .cs-share-strip{grid-template-columns:minmax(0,1fr); gap:28px}
+}
+
+/* CJK headings break between phrases, never mid-word: ja/zh phrases are wrapped by the build
+   (.cs-ph); Korean keeps its space-separated words whole. */
+.cs-cjk{min-width:0}
+.cs-ph{display:inline-block; max-width:100%}
+:lang(ko) h1,:lang(ko) h2,:lang(ko) h3{word-break:keep-all}
+</style>
+</head>
+<body>
+<div class="wrap wrap-app">
+  <header class="site">
+    <a class="brand" href="/de/"><img class="brand-logo" src="/brand/logo-small.png" alt="Akavjah Creations"><span class="word">Akavjah Creations<sup class="tm">™</sup></span></a>
+    <nav class="sitenav"><a href="/de/">Start</a><a href="/games/de/">Spiele</a><a href="/applications/de/">Apps</a><a href="/support/de/" aria-current="page">Support</a><a href="/privacy/de/">Datenschutz</a></nav>
+  </header>
+  <main class="cs">
+<div class="guide-top">
+      <p class="crumb">Support / Clearsum / Benutzerhandbuch</p>
+      <div class="cs-title"><img src="/applications/clearsum/media/icon-clearsum.png" alt="" width="96" height="96"><h1>Clearsum-Benutzerhandbuch</h1></div>
+      <p class="lede">Schritt-für-Schritt-Hilfe zu Clearsum auf Mac, iPhone und iPad. Wähle dein Gerät, um nur die passenden Schritte zu sehen, oder durchsuche das Handbuch.</p>
+      <p class="updated">Für Clearsum 1.0 · Zuletzt aktualisiert — Dezember 2026</p>
+      <div class="guide-tools">
+        <div class="guide-search"><label for="q">Suchen</label><input id="q" type="search" placeholder="Probier „abgleichen“ oder „kündigen“" autocomplete="off"></div>
+        <div class="seg" role="group" aria-label="Schritte anzeigen für">
+          <button type="button" data-set="all" aria-pressed="true">Alle Geräte</button><button type="button" data-set="mac" aria-pressed="false">Mac</button><button type="button" data-set="touch" aria-pressed="false">iPhone &amp; iPad</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="guide">
+      <nav class="toc" aria-label="Inhalt">
+        <details open id="toc-box"><summary>Inhalt</summary>
+        <ol>
+          <li><a href="#getting-started">Erste Schritte</a></li>
+          <li><a href="#accounts">Konten und Summen</a></li>
+          <li><a href="#register">Das Kontobuch</a></li>
+          <li><a href="#categories">Kategorien</a></li>
+          <li><a href="#reconcile">Mit einem Kontoauszug abgleichen</a></li>
+          <li><a href="#recurring">Wiederkehrende Posten</a></li>
+          <li><a href="#reminders">Rechnungserinnerungen</a></li>
+          <li><a href="#trends">Trends</a></li>
+          <li><a href="#reports">Berichte und Export</a></li>
+          <li><a href="#import">Buchungen importieren</a></li>
+          <li><a href="#calendar">Kalender</a></li>
+          <li><a href="#calculator">Rechner</a></li>
+          <li><a href="#partner-sharing">Partnerfreigabe</a></li>
+          <li><a href="#icloud">iCloud-Synchronisierung</a></li>
+          <li><a href="#security">App-Sperre und „Kontostände ausblenden“</a></li>
+          <li><a href="#themes">Designs</a></li>
+          <li><a href="#backups">Backups</a></li>
+          <li><a href="#pro">Clearsum Pro</a></li>
+          <li><a href="#mac">Menüs und Kurzbefehle auf dem Mac</a></li>
+          <li><a href="#troubleshooting">Fehlerbehebung</a></li>
+          <li><a href="#privacy">Datenschutz</a></li>
+          <li><a href="#contact">Kontakt und Support</a></li>
+        </ol>
+        </details>
+      </nav>
+
+      <div class="guide-body">
+      <p class="no-results" id="no-results" role="status">Im Handbuch passt nichts dazu. Probier ein kürzeres Wort oder <a href="#contact">schreib uns eine E-Mail</a>.</p>
+
+      <section id="getting-started">
+        <h2>Erste Schritte</h2>
+        <p>Clearsum ist ein Kontobuch. Du erfasst, was du ausgibst, einnimmst und umbuchst, und Clearsum hält jeden Kontostand aktuell. Mit deiner Bank verbindet sich Clearsum nicht.</p>
+        <h3>Den Rundgang machen</h3>
+        <p>Wenn du Clearsum zum ersten Mal öffnest, führt dich ein kurzer Rundgang mit einem Beispielkonto durch die App. Wähle <span class="ui">Weiter</span>, um fortzufahren, oder <span class="ui">Überspringen</span>, um direkt zu Clearsum zu gelangen. Das Beispielkonto wird entfernt, wenn der Rundgang endet. Um den Rundgang erneut zu machen, öffne die <span class="ui">Einstellungen</span> und wähle unter „Info“ <span class="ui">Rundgang starten</span>.</p>
+        <h3>Dein erstes Konto hinzufügen</h3>
+        <ol>
+          <li>Geh zu <span class="ui">Konten</span> und wähle <span class="ui">Konto hinzufügen</span> (+).</li>
+          <li>Gib unter <span class="ui">Kontoname</span> einen Namen ein, wähle eine <span class="ui">Art</span>, zum Beispiel Girokonto, und prüfe die <span class="ui">Währung</span>.</li>
+          <li>Trag unter <span class="ui">Anfangskontostand</span> bei <span class="ui">Aktueller Kontostand</span> den Betrag und bei <span class="ui">Stand</span> das Datum ein. Ist das Konto überzogen, verwende ein Minuszeichen. Bei einer Kreditkarte oder einem Kredit gibst du bei <span class="ui">Offener Betrag</span> den Betrag als positive Zahl ein.</li>
+          <li>Füge bei Bedarf <span class="ui">Notizen</span> hinzu und wähle dann <span class="ui">Sichern</span>.</li>
+        </ol>
+        <p class="tip">Tipp: Nimm den neuen Kontostand und das Datum deines letzten Kontoauszugs. Dann kannst du ab dem nächsten Auszug abgleichen.</p>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-first-account-mac-de.avif"><img src="/applications/clearsum/media/guide-first-account-mac-de.jpg" width="1440" height="900" alt="Das Formular für ein neues Konto auf dem Mac, mit Kontoname, Art, Währung und Anfangskontostand." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-first-account-iphone-de.avif"><img src="/applications/clearsum/media/guide-first-account-iphone-de.jpg" width="440" height="956" alt="Das Formular für ein neues Konto auf dem iPhone, mit Kontoname, Art, Währung und Anfangskontostand." loading="lazy" decoding="async"></picture><figcaption>Auf iPhone und iPad</figcaption></figure>
+        </div>
+        <h3>So findest du dich zurecht</h3>
+        <div class="os" data-os="mac"><p class="os-label">Mac</p>
+          <p>Die Bereichsleiste oben im Fenster listet alle Bereiche auf; mit <kbd>⌘</kbd> <kbd>1</kbd> bis <kbd>⌘</kbd> <kbd>7</kbd> wechselst du zwischen ihnen. Die Einstellungen öffnest du über das Zahnradsymbol oder über <span class="ui">Clearsum ▸ Einstellungen …</span> (<kbd>⌘</kbd> <kbd>,</kbd>).</p></div>
+        <div class="os" data-os="touch"><p class="os-label">iPhone</p>
+          <p>Die Tableiste enthält <span class="ui">Konten</span>, <span class="ui">Wiederkehrend</span>, <span class="ui">Erinnerungen</span>, <span class="ui">Trends</span> und <span class="ui">Mehr</span>. <span class="ui">Berichte</span>, <span class="ui">Kalender</span>, <span class="ui">Rechner</span> und <span class="ui">Einstellungen</span> findest du unter „Mehr“.</p></div>
+        <div class="os" data-os="touch"><p class="os-label">iPad</p>
+          <p>Die Seitenleiste listet alle Bereiche auf, ganz unten die <span class="ui">Einstellungen</span>.</p></div>
+      </section>
+
+      <section id="accounts">
+        <h2>Konten und Summen</h2>
+        <h3>Kontoarten</h3>
+        <p>Es gibt sechs Kontoarten: <span class="ui">Girokonto</span>, <span class="ui">Sparkonto</span>, <span class="ui">Bargeld</span>, <span class="ui">Kreditkarte</span>, <span class="ui">Kredit</span> und <span class="ui">Depot</span>.</p>
+        <h3>Verfügbares Guthaben und Nettovermögen</h3>
+        <p>Der Bildschirm „Konten“ zeigt zwei Summen:</p>
+        <ul>
+          <li><strong>Verfügbares Guthaben</strong>: deine Giro-, Spar- und Bargeldkonten zusammengerechnet.</li>
+          <li><strong>Nettovermögen</strong>: alle deine Konten, abzüglich dessen, was du bei Karten und Krediten schuldest.</li>
+        </ul>
+        <p>Aktiviere bei einer Kreditkarte in den Kontoeinstellungen <span class="ui">Vom verfügbaren Guthaben abziehen</span>, um zu sehen, was nach dem Bezahlen der Karte übrig bleibt.</p>
+        <h3>Ein Konto aus den Summen ausschließen</h3>
+        <p>Deaktiviere in den Einstellungen eines Kontos <span class="ui">In Summen einbeziehen</span>, um es aus Nettovermögen und verfügbarem Guthaben herauszunehmen, etwa ein langfristiges Sparkonto oder einen alten Kredit. Um mehrere Konten auf einmal festzulegen, wähle unter den Summen <span class="ui">Konten in den Summen auswählen</span>.</p>
+        <div class="os" data-os="mac"><p class="os-label">Mac</p><p>Oder klicke mit der rechten Maustaste auf das Konto und wähle <span class="ui">Aus Summen ausschließen</span>. Mit <span class="ui">In Summen einbeziehen</span> nimmst du es wieder auf.</p></div>
+        <div class="os" data-os="touch"><p class="os-label">iPhone und iPad</p><p>Oder halte das Konto gedrückt und wähle <span class="ui">Aus Summen ausschließen</span>. Mit <span class="ui">In Summen einbeziehen</span> nimmst du es wieder auf.</p></div>
+        <h3>Übersicht</h3>
+        <p>Die <span class="ui">Übersicht</span> ganz oben in der Kontenliste zeigt dein Nettovermögen der letzten 90 Tage, das verfügbare Guthaben, jedes Konto, die <span class="ui">Letzte Aktivität</span> und unter <span class="ui">Demnächst</span>, was in den nächsten 30 Tagen ansteht. Auf Mac und iPad erscheint sie auch, wenn kein Konto ausgewählt ist. Wähle ein Konto, um sein Kontobuch zu öffnen.</p>
+        <h3>Ein Konto bearbeiten, archivieren oder löschen</h3>
+        <p>Klicke auf dem Mac mit der rechten Maustaste auf ein Konto oder halte es auf iPhone und iPad gedrückt, um <span class="ui">Konto bearbeiten</span>, <span class="ui">Archivieren</span>, <span class="ui">Exportieren …</span> und <span class="ui">Löschen …</span> zu sehen. Auf iPhone und iPad kannst du auch nach links darüber streichen, um <span class="ui">Archivieren</span> und <span class="ui">Löschen</span> anzuzeigen.</p>
+        <ul>
+          <li><strong>Archiviere</strong> ein aufgelöstes Konto, um seinen Verlauf zu behalten. Es fällt aus deinen Summen heraus und zählt nicht zum Kontolimit der kostenlosen Version. <span class="ui">Archivierung aufheben</span> holt es zurück.</li>
+          <li><strong>Löschen</strong> entfernt das Konto samt seinen Buchungen endgültig. Clearsum bietet vorher <span class="ui">Stattdessen archivieren</span> an.</li>
+        </ul>
+      </section>
+
+      <section id="register">
+        <h2>Das Kontobuch</h2>
+        <p>Das Kontobuch eines Kontos listet seine Buchungen nach Monaten, die neuesten zuerst, mit dem Kontostand nach jeder Buchung. Jede Monatsüberschrift zeigt die Nettoveränderung des Monats.</p>
+        <h3>Eine Ausgabe, Einnahme oder Umbuchung hinzufügen</h3>
+        <div class="os" data-os="mac"><p class="os-label">Mac</p>
+          <ol><li>Wähle das Konto aus.</li><li>Klicke auf <span class="ui">Buchung hinzufügen</span> und wähle <span class="ui">Ausgabe</span>, <span class="ui">Einnahme</span> oder <span class="ui">Umbuchung</span>. Oder wähle <span class="ui">Ablage ▸ Neue Ausgabe</span> (<kbd>⌘</kbd> <kbd>N</kbd>), <span class="ui">Ablage ▸ Neue Einnahme</span> (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>) oder <span class="ui">Ablage ▸ Neue Umbuchung</span>.</li><li>Fülle die Details aus und klicke auf <span class="ui">Sichern</span> (oder <span class="ui">Sichern und weitere hinzufügen</span>).</li></ol></div>
+        <div class="os" data-os="touch"><p class="os-label">iPhone und iPad</p>
+          <ol><li>Öffne das Konto.</li><li>Tippe auf <span class="ui">Buchung hinzufügen</span> (+) und wähle <span class="ui">Ausgabe</span>, <span class="ui">Einnahme</span> oder <span class="ui">Umbuchung</span>.</li><li>Fülle die Details aus und tippe auf <span class="ui">Sichern</span> (oder <span class="ui">Sichern und weitere hinzufügen</span>).</li></ol></div>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-register-mac-de.avif"><img src="/applications/clearsum/media/guide-register-mac-de.jpg" width="1440" height="900" alt="Das Kontobuch eines Girokontos auf dem Mac, mit den Kontoständen oben und den Buchungen nach Monaten gruppiert." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-register-iphone-de.avif"><img src="/applications/clearsum/media/guide-register-iphone-de.jpg" width="440" height="956" alt="Das Kontobuch eines Girokontos auf dem iPhone, mit der Kontostandskarte oben und den Buchungen nach Monaten gruppiert." loading="lazy" decoding="async"></picture><figcaption>Auf iPhone und iPad</figcaption></figure>
+        </div>
+        <h3>Details einer Buchung</h3>
+        <ul>
+          <li><strong>Empfänger</strong> (bei Einnahmen <span class="ui">Von</span>). Clearsum schlägt Empfänger vor, die du schon verwendet hast, mit ihrer üblichen Kategorie. War die letzte Buchung bei diesem Empfänger steuerlich absetzbar, ist es die neue anfangs auch.</li>
+          <li><strong>Kategorie.</strong> Pflicht bei jeder Ausgabe und Einnahme. Wähle <span class="ui">Neue Kategorie …</span>, um eine hinzuzufügen (siehe <a href="#categories">Kategorien</a>).</li>
+          <li><strong>Datum.</strong> Ein Datum in der Zukunft macht die Buchung zu einer geplanten Buchung: Sie zählt unter <span class="ui">Danach</span>, nicht zum heutigen Kontostand.</li>
+          <li><strong>Weitere Details</strong>: optional eine <strong>Schecknummer</strong> und eine <strong>Notiz</strong> sowie der Schalter <strong>Steuerlich absetzbar</strong>, der die Markierung <span class="ui">Absetzbar</span> hinzufügt und die Buchung in den <a href="#reports">Steuerbericht</a> aufnimmt.</li>
+          <li><strong>Erstattung oder Rückgabe</strong>: Geld, das du für einen Kauf zurückbekommst. Es verringert die Ausgaben der Kategorie, statt als Einnahme zu zählen.</li>
+        </ul>
+        <h3>Umbuchungen</h3>
+        <p>Eine Umbuchung verschiebt Geld zwischen zwei deiner Konten, etwa eine Einzahlung aufs Sparkonto oder die Begleichung einer Kreditkarte. Wähle die <span class="ui">Richtung</span> (<span class="ui">Geldausgang</span> oder <span class="ui">Geldeingang</span>) und das andere Konto. Die Umbuchung erscheint in beiden Kontobüchern und zählt nie als Ausgabe oder Einnahme. Wenn du sie löschst, verschwindet sie aus beiden.</p>
+        <h3>Eine Buchung als bestätigt markieren</h3>
+        <p>Eine Buchung ist <strong>geplant</strong> (mit einem Datum in der Zukunft), <strong>noch nicht bestätigt</strong> (deine Bank hat sie noch nicht verarbeitet), <strong>bestätigt</strong> (deine Bank hat sie verarbeitet) oder <strong>abgeglichen</strong> (mit einem Kontoauszug abgeglichen; siehe <a href="#reconcile">Abgleichen</a>).</p>
+        <div class="os" data-os="mac"><p class="os-label">Mac</p><p>Klicke auf die Markierung neben einer nicht bestätigten Buchung oder klicke mit der rechten Maustaste darauf und wähle <span class="ui">Als bestätigt markieren …</span> oder <span class="ui">Als nicht bestätigt markieren</span>.</p></div>
+        <div class="os" data-os="touch"><p class="os-label">iPhone und iPad</p><p>Tippe auf die Markierung neben einer nicht bestätigten Buchung oder streiche nach rechts und tippe auf <span class="ui">Bestätigt</span>. Zum Rückgängigmachen streichst du nach rechts und tippst auf <span class="ui">Nicht bestätigt</span>. Wenn du die Buchung gedrückt hältst, findest du auch <span class="ui">Als bestätigt markieren …</span></p></div>
+        <p>Bestätigst du eine geplante Buchung vorzeitig, ändert sich ihr Datum auf heute. Würde dadurch ein Kontostand unter null fallen, warnt dich Clearsum vorher.</p>
+        <h3>Kontostände über dem Kontobuch</h3>
+        <ul>
+          <li>Der aktuelle Kontostand des Kontos.</li>
+          <li><span class="ui">Noch nicht bestätigt</span>: die Summe, die noch auf deine Bank wartet.</li>
+          <li><span class="ui">Anstehend</span>: geplante Buchungen, einschließlich wiederkehrender Posten.</li>
+          <li><span class="ui">Danach</span>: dein Kontostand, sobald diese gebucht sind.</li>
+          <li><span class="ui">Abgeglichen bis</span>: das Datum deines letzten Abgleichs.</li>
+        </ul>
+        <h3>Eine Buchung bearbeiten oder löschen</h3>
+        <div class="os" data-os="mac"><p class="os-label">Mac</p><p>Klicke auf eine Buchung, um sie anzusehen, oder klicke mit der rechten Maustaste darauf für <span class="ui">Bearbeiten</span> und <span class="ui">Löschen …</span></p></div>
+        <div class="os" data-os="touch"><p class="os-label">iPhone und iPad</p><p>Tippe auf eine Buchung und dann auf <span class="ui">Bearbeiten</span>. Oder streiche nach links für <span class="ui">Bearbeiten</span> und <span class="ui">Löschen</span>.</p></div>
+        <p>Eine geöffnete Buchung lässt sich erst ändern, wenn du <span class="ui">Bearbeiten</span> wählst. So ändert sich nichts aus Versehen.</p>
+        <p>Wenn du eine abgeglichene Buchung bearbeitest oder löschst, erscheint vorher eine Warnung, weil das Konto danach möglicherweise nicht mehr mit seinem Kontoauszug übereinstimmt.</p>
+      </section>
+
+      <section id="categories">
+        <h2>Kategorien</h2>
+        <p>Clearsum bringt Ausgaben- und Einnahmenkategorien mit, und du kannst kostenlos eigene hinzufügen.</p>
+        <h3>Eine Kategorie in jeder Kategorienliste hinzufügen</h3>
+        <p>Wähle in einer beliebigen Kategorienliste <span class="ui">Neue Kategorie …</span>. Gib unter <span class="ui">Name</span> einen Namen ein, wähle <span class="ui">Symbol</span> und <span class="ui">Farbe</span> und ordne die Kategorie bei Bedarf als <span class="ui">Unterkategorie von</span> einer anderen ein. Gibt es den Namen schon, bietet Clearsum an, diese Kategorie zu verwenden.</p>
+        <h3>Kategorien bearbeiten, ausblenden, löschen oder wiederherstellen</h3>
+        <ol>
+          <li>Öffne die <span class="ui">Einstellungen</span> und wähle <span class="ui">Kategorien</span>.</li>
+          <li>Zum Hinzufügen wählst du <span class="ui">Neue Ausgabenkategorie</span> oder <span class="ui">Neue Einnahmenkategorie</span>.</li>
+          <li>Um eine Kategorie umzubenennen oder ihr Symbol oder ihre Farbe zu ändern, wähle <span class="ui">Bearbeiten</span>.</li>
+          <li>Um eine Kategorie auszublenden, wähle <span class="ui">Ausblenden</span>. Buchungen behalten sie, sodass sich frühere Berichte nicht ändern. Um sie zurückzuholen, wähle unter „Ausgeblendet“ <span class="ui">Wiederherstellen</span>.</li>
+          <li>Um eine selbst hinzugefügte Kategorie zu löschen, wähle <span class="ui">Löschen</span>. Wird sie von Buchungen oder wiederkehrenden Posten verwendet, fragt Clearsum zuerst, in welche Kategorie diese verschoben werden sollen. Integrierte Kategorien kannst du ausblenden, aber nicht löschen.</li>
+        </ol>
+      </section>
+
+      <section id="reconcile">
+        <h2>Mit einem Kontoauszug abgleichen</h2>
+        <p>Beim Abgleichen prüfst du dein Kontobuch anhand eines Konto- oder Kreditkartenauszugs. So weißt du, dass jede Buchung stimmt.</p>
+        <ol>
+          <li>Öffne das Konto und wähle <span class="ui">Abgleichen</span> (auf dem Mac auch <span class="ui">Konto ▸ Abgleichen …</span>).</li>
+          <li>Fülle <span class="ui">Enddatum des Kontoauszugs</span> und <span class="ui">Neuer Kontostand laut Kontoauszug</span> aus (bei einer Karte oder einem Kredit <span class="ui">Offener Betrag laut Kontoauszug</span>) und wähle dann <span class="ui">Weiter</span>.</li>
+          <li>Markiere jede Buchung, die auf dem Kontoauszug steht, oder wähle <span class="ui">Alle markieren</span>. Die <span class="ui">Differenz</span> wird dabei laufend aktualisiert.</li>
+          <li>Sobald die Differenz null ist, wähle <span class="ui">Abschließen</span>.</li>
+        </ol>
+        <p>Der erste Abgleich beginnt beim Anfangskontostand, jeder weitere dort, wo der vorherige endete. Die markierten Buchungen werden <strong>abgeglichen</strong>, und das Konto zeigt <span class="ui">Abgeglichen bis</span> mit dem Datum des Kontoauszugs. Wenn du eine abgeglichene Buchung änderst, erscheint vorher eine Warnung, und dein Partner bzw. deine Partnerin kann sie nicht ändern.</p>
+        <p>Um mittendrin aufzuhören und deine Markierungen zu behalten, wähle <span class="ui">Für später sichern</span>.</p>
+        <p class="tip">Ist die Differenz nicht null, such nach einer fehlenden Buchung, einem anders eingegebenen Betrag oder einer markierten Buchung, die gar nicht auf diesem Kontoauszug steht.</p>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-reconcile-mac-de.avif"><img src="/applications/clearsum/media/guide-reconcile-mac-de.jpg" width="1440" height="900" alt="Abgleich auf dem Mac: der neue Kontostand laut Kontoauszug, eine Liste markierter Buchungen und eine Differenz von null." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-reconcile-iphone-de.avif"><img src="/applications/clearsum/media/guide-reconcile-iphone-de.jpg" width="440" height="956" alt="Abgleich auf dem iPhone: der neue Kontostand laut Kontoauszug, eine Liste markierter Buchungen und eine Differenz von null." loading="lazy" decoding="async"></picture><figcaption>Auf iPhone und iPad</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="recurring">
+        <h2>Wiederkehrende Posten</h2>
+        <p>Wiederkehrende Posten sind geplante Rechnungen, Gehaltseingänge und Umbuchungen, etwa Miete, Gehalt oder eine monatliche Umbuchung aufs Sparkonto. Clearsum trägt jeden Posten am Fälligkeitstag in sein Konto ein. Bis dahin ist er in den anstehenden Summen enthalten, zum Beispiel unter <span class="ui">Danach</span>.</p>
+        <h3>Einen wiederkehrenden Posten hinzufügen</h3>
+        <ol>
+          <li>Geh zu <span class="ui">Wiederkehrend</span>, wähle <span class="ui">Neuer Posten</span> und dann <span class="ui">Rechnung oder Ausgabe</span>, <span class="ui">Einnahme</span> oder <span class="ui">Umbuchung</span>.</li>
+          <li>Gib Betrag, Empfänger, Kategorie und Konto ein (bei einer Umbuchung beide Konten).</li>
+          <li>Wähle unter <span class="ui">Wiederholen</span>, wie oft der Posten anfällt: Täglich, Wöchentlich, Alle 2 Wochen, Alle 4 Wochen, Monatlich, Alle 2 Monate, Vierteljährlich, Alle 6 Monate oder Jährlich.</li>
+          <li>Leg unter <span class="ui">Erste Fälligkeit</span> das Datum fest. Soll der Posten an einem bestimmten Datum enden, aktiviere <span class="ui">Endet</span> und leg unter <span class="ui">Letzte Fälligkeit</span> das Datum fest.</li>
+          <li>Aktiviere bei einer Rechnung <span class="ui">Erinnern</span>, um <a href="#reminders">Erinnerungen</a> zu erhalten.</li>
+          <li>Lass <span class="ui">In Prognose einbeziehen</span> aktiviert, damit der Posten in den Summen oben unter „Wiederkehrend“ enthalten ist.</li>
+        </ol>
+        <p>Am Fälligkeitstag erscheint die Buchung im Kontobuch. Markiere sie als bestätigt, sobald deine Bank sie verarbeitet hat.</p>
+        <h3>Den kommenden Monat im Blick</h3>
+        <p>Oben unter „Wiederkehrend“ siehst du <span class="ui">Monatliche Einnahmen</span>, <span class="ui">Monatliche Rechnungen</span> und <span class="ui">Voraussichtlicher Kontostand nach Rechnungen</span> (bzw. <span class="ui">Voraussichtlicher Fehlbetrag nach Rechnungen</span>). <span class="ui">Nächste 30 Tage</span> listet auf, was bald fällig ist. Posten, bei denen „In Prognose einbeziehen“ deaktiviert ist oder deren Konto aus deinen Summen ausgeschlossen ist, werden nicht berücksichtigt.</p>
+        <h3>Eine Rechnung vorzeitig buchen</h3>
+        <p>Um eine Rechnung zu erfassen, die du vorzeitig bezahlt hast, wähle daneben unter „Nächste 30 Tage“ <span class="ui">Buchen</span> oder in ihrem Menü <span class="ui">Jetzt buchen …</span>. Nach deiner Bestätigung wird die Buchung mit dem heutigen Datum eingetragen.</p>
+        <h3>Einen wiederkehrenden Posten bearbeiten</h3>
+        <p>Öffne den Posten und wähle <span class="ui">Bearbeiten</span>. Die Änderungen gelten für künftige Buchungen. Um nur eine einzelne Buchung zu ändern, bearbeite sie im Kontobuch, sobald sie eingetragen ist (am Fälligkeitstag oder nachdem du sie gebucht hast). Eine Rechnung kannst du auch unter „Erinnerungen“ öffnen.</p>
+        <h3>Einen wiederkehrenden Posten löschen</h3>
+        <p>Klicke auf dem Mac mit der rechten Maustaste auf den Posten oder halte ihn auf iPhone und iPad gedrückt und wähle <span class="ui">Löschen …</span>. Oder öffne ihn und wähle <span class="ui">Wiederkehrenden Posten löschen</span>. Seine anstehenden geplanten Buchungen werden entfernt; bereits fällige bleiben in deinem Kontobuch.</p>
+        <h3>Pausieren und fortsetzen</h3>
+        <div class="os" data-os="mac"><p class="os-label">Mac</p><p>Klicke mit der rechten Maustaste auf den Posten und wähle <span class="ui">Pausieren …</span> oder <span class="ui">Fortsetzen</span>.</p></div>
+        <div class="os" data-os="touch"><p class="os-label">iPhone und iPad</p><p>Halte den Posten gedrückt und wähle <span class="ui">Pausieren …</span> oder <span class="ui">Fortsetzen</span>.</p></div>
+        <p>Beim Pausieren entstehen keine neuen Buchungen mehr, und anstehende werden aus „Nächste 30 Tage“ und deinen voraussichtlichen Kontoständen entfernt. Clearsum zeigt dir vor der Bestätigung, was entfernt wird. Buchungen, die schon in deinem Kontobuch stehen, bleiben. <strong>Beim Fortsetzen wird der Posten ab diesem Tag neu geplant</strong>; alles, was während der Pause fällig gewesen wäre, wird übersprungen.</p>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-recurring-mac-de.avif"><img src="/applications/clearsum/media/guide-recurring-mac-de.jpg" width="1440" height="900" alt="Eine wiederkehrende Rechnung auf dem Mac bearbeiten: Betrag, Empfänger, Kategorie, „Wiederholen“ auf „Monatlich“ und „Erinnern“ aktiviert." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-recurring-iphone-de.avif"><img src="/applications/clearsum/media/guide-recurring-iphone-de.jpg" width="440" height="956" alt="Eine wiederkehrende Rechnung auf dem iPhone bearbeiten: Betrag, Empfänger, Kategorie, „Wiederholen“ auf „Monatlich“ und „Erinnern“ aktiviert." loading="lazy" decoding="async"></picture><figcaption>Auf iPhone und iPad</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="reminders">
+        <h2>Rechnungserinnerungen</h2>
+        <p>Unter „Erinnerungen“ stehen zwei Arten von Rechnungen:</p>
+        <ul>
+          <li><strong>Erinnerungen, die du hinzufügst</strong>: Wähle <span class="ui">Neue Erinnerung</span> (oder <span class="ui">Erinnerung hinzufügen</span>, wenn die Liste leer ist) und gib dann ein, was fällig ist, den Betrag, falls du ihn kennst, und das Datum bei <span class="ui">Fällig am</span>.</li>
+          <li><strong>Wiederkehrende Rechnungen</strong>, bei denen <span class="ui">Erinnern</span> aktiviert ist.</li>
+        </ul>
+        <p>Wenn du eine Rechnung bezahlst, wähle <span class="ui">Als bezahlt markieren</span>. Bei einer wiederkehrenden Rechnung wird damit ihre Buchung als bestätigt markiert; würde ein Kontostand unter null fallen, fragt Clearsum vorher nach. Bei einer selbst hinzugefügten Erinnerung macht <span class="ui">Als unbezahlt markieren</span> das wieder rückgängig.</p>
+        <p>Um eine selbst hinzugefügte Erinnerung zu löschen, klicke auf dem Mac mit der rechten Maustaste darauf oder halte sie auf iPhone und iPad gedrückt und wähle <span class="ui">Löschen …</span>. Oder öffne sie und wähle <span class="ui">Erinnerung löschen</span>.</p>
+        <h3>Optionen für Erinnerungen</h3>
+        <ul>
+          <li><strong>Wiederholen</strong>: <span class="ui">Nie</span> für eine einmalige Rechnung oder wie oft sie sich wiederholt. Markierst du eine sich wiederholende Erinnerung als bezahlt, wird die nächste angelegt.</li>
+          <li><strong>Erinnern</strong>: wann die erste Erinnerung kommt. <span class="ui">Standard</span> übernimmt deine Auswahl aus den Einstellungen.</li>
+          <li><strong>Täglich erinnern, bis bezahlt</strong>: nach dem Fälligkeitsdatum jeden Tag eine Erinnerung, bis du die Rechnung als bezahlt markierst. Deaktiviere die Option, wenn du nur vor dem und am Fälligkeitsdatum erinnert werden möchtest. Wiederkehrende Rechnungen erinnern immer täglich, bis sie bezahlt sind.</li>
+        </ul>
+        <h3>Mitteilungen aktivieren</h3>
+        <ol>
+          <li>Öffne die <span class="ui">Einstellungen</span> und aktiviere unter „Mitteilungen“ <span class="ui">Rechnungserinnerungen</span>. Erlaube Mitteilungen, wenn du gefragt wirst.</li>
+          <li>Wähle die <span class="ui">Erste Erinnerung</span>: am Fälligkeitsdatum, 1, 2 oder 3 Tage vorher oder 1 Woche vorher.</li>
+          <li>Wähle die <span class="ui">Uhrzeit</span>.</li>
+        </ol>
+        <p>Die Mitteilungseinstellungen gelten pro Gerät. Die kostenlose Version erlaubt 3 unbezahlte Erinnerungen; bezahlte Erinnerungen und wiederkehrende Rechnungen zählen nicht mit.</p>
+      </section>
+
+      <section id="trends">
+        <h2>Trends</h2>
+        <p>Trends zeigt, wie sich dein Geld im Lauf der Zeit bewegt:</p>
+        <ul>
+          <li><strong>Einnahmen</strong>, <strong>Ausgaben</strong> und was du gespart (oder zu viel ausgegeben) hast, im Vergleich zum vorherigen Zeitraum.</li>
+          <li><strong>Cashflow</strong>: Einnahmen und Ausgaben nebeneinander. Klicke oder tippe auf einen Balken, um seine Buchungen zu sehen.</li>
+          <li><strong>Ausgaben nach Kategorie</strong>, mit dem Anteil jeder Kategorie.</li>
+          <li><strong>Top-Empfänger</strong>: an wen du am meisten gezahlt hast.</li>
+          <li><strong>Nettovermögen</strong> im gewählten Zeitraum.</li>
+        </ul>
+        <p>Wähle oben den <span class="ui">Zeitraum</span>: <span class="ui">7T</span>, <span class="ui">30T</span>, <span class="ui">1M</span>, <span class="ui">3M</span>, <span class="ui">6M</span>, <span class="ui">1J</span> oder <span class="ui">2J</span>. Bei 7T gibt es einen Balken pro Tag. Die kostenlose Version umfasst 7T und 30T; für die anderen brauchst du Clearsum Pro.</p>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-trends-mac-de.avif"><img src="/applications/clearsum/media/guide-trends-mac-de.jpg" width="1440" height="900" alt="Trends auf dem Mac: Cashflow-Balken, Ausgaben nach Kategorie und Top-Empfänger." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot tablet" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-trends-ipad-de.avif"><img src="/applications/clearsum/media/guide-trends-ipad-de.jpg" width="1376" height="1032" alt="Trends auf dem iPad: Cashflow-Balken, Ausgaben nach Kategorie und Top-Empfänger." loading="lazy" decoding="async"></picture><figcaption>Auf dem iPad</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="reports">
+        <h2>Berichte und Export</h2>
+        <h3>Einen Steuerbericht erstellen (Clearsum Pro)</h3>
+        <p>Der Steuerbericht listet alle Buchungen, die du in einem Steuerjahr als steuerlich absetzbar markiert hast, nach Kategorie auf, mit Summen für <span class="ui">Absetzbare Ausgaben</span> und <span class="ui">Absetzbare Einnahmen</span>.</p>
+        <ol>
+          <li>Geh zu <span class="ui">Berichte</span>; dort siehst du den <span class="ui">Steuerbericht</span>.</li>
+          <li>Wähle das Steuerjahr mit den Pfeilen oder wähle die Jahreszahl, um es aus einer Liste auszusuchen.</li>
+          <li>Beginnt dein Steuerjahr nicht im Januar, wähle <span class="ui">Optionen</span> und leg den <span class="ui">Beginn des Steuerjahrs</span> fest, zum Beispiel Juli für Australien, 1. April für Indien und Neuseeland oder 6. April für das Vereinigte Königreich.</li>
+          <li>Wähle <span class="ui">PDF</span>, um den Bericht zu sichern, zu drucken oder zu teilen, oder <span class="ui">Tabelle</span> für eine CSV-Datei, die deine Steuerberatung öffnen kann.</li>
+        </ol>
+        <p>Um Konten einzubeziehen, die mit dir geteilt werden, aktiviere unter „Optionen“ <span class="ui">Mit dir geteilte Konten einbeziehen</span>. Diese Buchungen sind möglicherweise bei deinem Partner bzw. deiner Partnerin absetzbar, nicht bei dir. Clearsum entscheidet nicht, was steuerlich absetzbar ist, und ist keine Steuerberatung.</p>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-tax-report-mac-de.avif"><img src="/applications/clearsum/media/guide-tax-report-mac-de.jpg" width="1440" height="900" alt="Der Steuerbericht auf dem Mac, mit absetzbaren Buchungen nach Kategorie und Summen für das Jahr." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-tax-report-iphone-de.avif"><img src="/applications/clearsum/media/guide-tax-report-iphone-de.jpg" width="440" height="956" alt="Der Steuerbericht auf dem iPhone, mit absetzbaren Buchungen nach Kategorie und Summen für das Jahr." loading="lazy" decoding="async"></picture><figcaption>Auf iPhone und iPad</figcaption></figure>
+        </div>
+        <h3>Als CSV exportieren (kostenlos)</h3>
+        <ul>
+          <li><strong>Ein Konto</strong>: Klicke auf dem Mac mit der rechten Maustaste auf das Konto oder halte es auf iPhone und iPad gedrückt und wähle <span class="ui">Exportieren …</span></li>
+          <li><strong>Alle Konten</strong>: Wähle in den <span class="ui">Einstellungen</span> unter „Backups“ <span class="ui">Alle Konten exportieren …</span> Auf dem Mac kannst du auch <span class="ui">Ablage ▸ Alle Konten exportieren …</span> wählen.</li>
+        </ul>
+        <p>Die CSV-Datei enthält deinen gesamten Verlauf und lässt sich in jeder Tabellenkalkulation öffnen, etwa in Numbers oder Excel.</p>
+      </section>
+
+      <section id="import">
+        <h2>Buchungen importieren</h2>
+        <p>Importiere Buchungen, statt sie abzutippen. Clearsum liest:</p>
+        <table class="limits">
+          <thead><tr><th scope="col">Was</th><th scope="col">Kostenlos</th><th scope="col">Clearsum Pro</th></tr></thead>
+          <tbody>
+            <tr><td>Tabellendateien (CSV oder Excel)</td><td>Bis zu 50 Zeilen pro Monat</td><td>Ohne Limit</td></tr>
+            <tr><td>Kontoauszüge als PDF</td><td>Nicht enthalten</td><td>Ohne Limit</td></tr>
+            <tr><td>Fotos, Bildschirmfotos und Kamerascans von Kontoauszügen</td><td>Nicht enthalten</td><td>Ohne Limit</td></tr>
+            <tr><td>OFX- und QIF-Downloads von deiner Bank</td><td>Nicht enthalten</td><td>Ohne Limit</td></tr>
+          </tbody>
+        </table>
+        <h3>Einen Import starten</h3>
+        <div class="os" data-os="mac"><p class="os-label">Mac</p>
+          <ol><li>Geh zu <span class="ui">Konten</span>, klicke auf <span class="ui">Importieren</span> und wähle dann <span class="ui">Aus Fotos auswählen</span> oder <span class="ui">Datei auswählen …</span> Oder wähle <span class="ui">Ablage ▸ Importieren ▸ Aus Datei …</span> oder <span class="ui">Aus Fotos …</span></li><li>Prüfe die Zeilen im Fenster <span class="ui">Import prüfen</span>. Es öffnet sich separat, sodass dein Kontobuch sichtbar bleibt.</li></ol></div>
+        <div class="os" data-os="touch"><p class="os-label">iPhone und iPad</p>
+          <ol><li>Geh zu <span class="ui">Konten</span> und tippe auf <span class="ui">Importieren</span>.</li><li>Wähle <span class="ui">Mit Kamera scannen</span>, <span class="ui">Aus Fotos auswählen</span> oder <span class="ui">Datei auswählen …</span></li></ol></div>
+        <h3>Vor dem Import prüfen</h3>
+        <p>Erst wenn du „Importieren“ wählst, wird etwas in dein Kontobuch übernommen:</p>
+        <ol>
+          <li>Wähle das Konto, zu dem die Zeilen gehören.</li>
+          <li>Vergleiche jede Zeile mit deinem Kontoauszug. Aus einem Bild oder PDF gelesener Text kann Fehler enthalten; Zeilen, die du genauer prüfen solltest, stehen unter <span class="ui">Diese Zeilen prüfen</span>. Klicke oder tippe auf eine Zeile, um sie neben dem Originaltext des Kontoauszugs zu bearbeiten.</li>
+          <li>Wähle für jede Zeile eine Kategorie. Clearsum bietet an, sie für die anderen Zeilen dieses Empfängers zu übernehmen, und merkt sie sich für künftige Importe. <span class="ui">Alle kategorisieren …</span> gibt allen Zeilen ohne Kategorie dieselbe Kategorie.</li>
+          <li>Deaktiviere Zeilen, die du nicht importieren möchtest. Zeilen unter <span class="ui">Bereits in deinem Kontobuch</span> sind deaktiviert, um Duplikate zu vermeiden; aktiviere eine, wenn du sie trotzdem importieren möchtest.</li>
+          <li>Wähle <span class="ui">Importieren</span>. Die Buchungen werden als bestätigt hinzugefügt.</li>
+        </ol>
+        <p>Um alles aus dieser Datei wieder zu entfernen, wähle direkt danach <span class="ui">Import widerrufen</span>.</p>
+        <p>Ist die Datei deiner Bank passwortgeschützt, fragt Clearsum nach dem Passwort. Banken verwenden oft dein Geburtsdatum oder deine Ausweisnummer. Das Passwort wird nur zum Öffnen der Datei verwendet und nicht gespeichert.</p>
+        <p class="tip">Kontoauszüge und Fotos werden auf deinem Gerät gelesen. Es wird nichts hochgeladen.</p>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-import-review-mac-de.avif"><img src="/applications/clearsum/media/guide-import-review-mac-de.jpg" width="780" height="781" alt="Das Fenster „Import prüfen“ auf dem Mac, mit aus einem PDF-Kontoauszug gelesenen Zeilen, einige davon zum Prüfen markiert." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-import-review-iphone-de.avif"><img src="/applications/clearsum/media/guide-import-review-iphone-de.jpg" width="440" height="956" alt="Einen Import auf dem iPhone prüfen: aus einem PDF-Kontoauszug gelesene Zeilen, einige davon zum Prüfen markiert." loading="lazy" decoding="async"></picture><figcaption>Auf iPhone und iPad</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="calendar">
+        <h2>Kalender</h2>
+        <p>Der Kalender zeigt deine Buchungen nach Tagen. Wähle einen Tag, um seine Buchungen zu sehen, oder <span class="ui">Heute</span>, um zurückzuspringen. Kleine Balken zeigen, an welchen Wochentagen im angezeigten Monat am meisten los war.</p>
+      </section>
+
+      <section id="calculator">
+        <h2>Rechner</h2>
+        <p>Mit dem Rechner rechnest du schnell etwas aus, etwa ein Trinkgeld oder eine Summe. Jedes Ergebnis landet auf dem <span class="ui">Ergebnisstreifen</span>; klicke oder tippe auf ein Ergebnis, um es wiederzuverwenden.</p>
+      </section>
+
+      <section id="partner-sharing">
+        <h2>Partnerfreigabe</h2>
+        <p>Mit der Partnerfreigabe teilst du die Konten, die du auswählst, mit einer anderen Person. Nur wer die Freigabe einrichtet, braucht Clearsum Pro. Aktiviere zuerst <span class="ui">Mit iCloud synchronisieren</span>.</p>
+        <h3>Deinen Partner bzw. deine Partnerin einladen</h3>
+        <ol>
+          <li>Öffne die <span class="ui">Einstellungen</span> und wähle <span class="ui">Partnerfreigabe</span>.</li>
+          <li>Gib die E-Mail-Adresse oder Telefonnummer ein, die dein Partner bzw. deine Partnerin für den Apple Account verwendet.</li>
+          <li>Wähle <span class="ui">Einladung senden</span>. Nur die eingeladene Person kann den Link öffnen, selbst wenn er weitergeleitet wird.</li>
+          <li>Sobald sie ihn öffnet, erscheinen deine geteilten Konten in ihrer Kontenliste unter <span class="ui">Geteilt von</span> mit deinem Namen. Das kann eine Minute dauern.</li>
+        </ol>
+        <p>Kommt die Einladung nicht an, wähle <span class="ui">Erneut senden</span> oder <span class="ui">Auf anderem Weg senden</span>, um den Link selbst zu verschicken.</p>
+        <h3>Festlegen, was die andere Person sieht</h3>
+        <p>Jedes Konto steht anfangs auf <span class="ui">Nur ich</span>. Wähle für jedes Konto:</p>
+        <ul>
+          <li><strong>Nur ich</strong>: für die andere Person nicht sichtbar.</li>
+          <li><strong>Partner kann ansehen</strong>: Die andere Person sieht das Konto, kann es aber nicht ändern.</li>
+          <li><strong>Partner kann bearbeiten</strong>: Die andere Person kann außerdem Buchungen hinzufügen und ändern, mit Ausnahme abgeglichener Buchungen. Kontoeinstellungen, wiederkehrende Posten und das Abgleichen bleiben bei dir.</li>
+        </ul>
+        <p>Du kannst das jederzeit ändern; der gesamte Verlauf des Kontos geht dabei mit. Konten, die mit dir geteilt werden, erscheinen nie in deinen eigenen Summen.</p>
+        <h3>Aktivitäten der anderen Person sehen</h3>
+        <p><span class="ui">Einstellungen ▸ Aktivität</span> zeigt für die letzten 90 Tage die Buchungen, die andere in geteilten Konten hinzugefügt haben, ausgelöste Erinnerungen und Ereignisse der Partnerfreigabe. Buchungen deines Partners bzw. deiner Partnerin zeigen außerdem <span class="ui">Hinzugefügt von</span> mit dem jeweiligen Namen. <span class="ui">Alle als gelesen markieren</span> und <span class="ui">Alle löschen</span> wirken sich nur auf diese Liste aus.</p>
+        <h3>Die Freigabe beenden</h3>
+        <p>Wähle unter „Partnerfreigabe“ <span class="ui">Partner bzw. Partnerin entfernen</span>. Deine geteilten Konten verschwinden von den Geräten der anderen Person; auf deinen ändert sich nichts. Wenn du eingeladen wurdest, öffne <span class="ui">Einstellungen ▸ Mit dir geteilt</span> und wähle <span class="ui">Konten von [Name] nicht mehr sehen</span>, wobei dort der Name deines Partners bzw. deiner Partnerin steht. Die Konten verschwinden von deinen Geräten; bei der anderen Person ändert sich nichts.</p>
+        <p class="tip">Die Partnerfreigabe nutzt Apples iCloud-Freigabe zwischen euch beiden. Wir sehen deine Konten nie.</p>
+        <div class="shot-pair">
+          <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-partner-mac-de.avif"><img src="/applications/clearsum/media/guide-partner-mac-de.jpg" width="900" height="592" alt="Partnerfreigabe auf dem Mac: eine eingeladene Person und eine Liste von Konten mit „Nur ich“, „Partner kann ansehen“ oder „Partner kann bearbeiten“." loading="lazy" decoding="async"></picture><figcaption>Auf dem Mac</figcaption></figure>
+          <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-partner-iphone-de.avif"><img src="/applications/clearsum/media/guide-partner-iphone-de.jpg" width="440" height="956" alt="Partnerfreigabe auf dem iPhone: eine eingeladene Person und eine Liste von Konten mit „Nur ich“, „Partner kann ansehen“ oder „Partner kann bearbeiten“." loading="lazy" decoding="async"></picture><figcaption>Auf iPhone und iPad</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="icloud">
+        <h2>iCloud-Synchronisierung</h2>
+        <p>Mit aktivierter iCloud-Synchronisierung ist dein Kontobuch auf Mac, iPhone und iPad auf demselben Stand. Es wird über deine eigene private iCloud synchronisiert, auf die wir keinen Zugriff haben.</p>
+        <ol>
+          <li>Melde dich auf jedem Gerät mit demselben Apple Account an und stell sicher, dass iCloud aktiviert ist.</li>
+          <li>Öffne in Clearsum die <span class="ui">Einstellungen</span> und aktiviere <span class="ui">Mit iCloud synchronisieren</span>.</li>
+          <li>Beende Clearsum vollständig und öffne es wieder. Dann startet die Synchronisierung.</li>
+        </ol>
+        <p>Einstellungen ▸ iCloud zeigt bei <span class="ui">iCloud-Account</span> den Status deines Accounts und bei <span class="ui">Aktuell</span>, ob Clearsum gerade synchronisiert. Das Deaktivieren der Synchronisierung betrifft nur das jeweilige Gerät.</p>
+      </section>
+
+      <section id="security">
+        <h2>App-Sperre und „Kontostände ausblenden“</h2>
+        <ul>
+          <li><strong>App-Sperre</strong>: Aktiviere in den <span class="ui">Einstellungen</span> unter „Datenschutz“ den Schalter <span class="ui">Mit … sperren</span>. Er nennt die Methode deines Geräts: auf dem Mac Touch ID oder dein Mac-Passwort, auf iPhone und iPad Face ID, Touch ID oder deinen Code. Clearsum fordert dich dann bei jedem Öffnen auf, die App zu entsperren.</li>
+          <li><strong>Kontostände ausblenden</strong>: macht jeden Betrag auf dem Bildschirm unscharf, praktisch in der Öffentlichkeit. Du aktivierst es in den <span class="ui">Einstellungen</span> unter „Datenschutz“.</li>
+        </ul>
+        <p>Beides ist kostenlos und wird auf jedem Gerät separat eingestellt.</p>
+      </section>
+
+      <section id="themes">
+        <h2>Designs</h2>
+        <p>Wähle unter <span class="ui">Einstellungen ▸ Darstellung</span> eines von neun kostenlosen Farbdesigns: Lagune, Royal, Onyx, Karmesin, Blüte, Saphir, Elfenbein, Noir und Graphit. Elfenbein ist immer hell und Noir immer dunkel; die anderen folgen der hellen oder dunklen Darstellung deines Geräts.</p>
+      </section>
+
+      <section id="backups">
+        <h2>Backups</h2>
+        <p>Clearsum sichert das Kontobuch jedes Geräts täglich und behält die letzten 30 Backups auf diesem Gerät. Um sofort ein Backup zu machen, öffne die <span class="ui">Einstellungen</span> und wähle unter „Backups“ <span class="ui">Jetzt sichern</span>. <span class="ui">Letztes Backup</span> zeigt, wann das neueste erstellt wurde.</p>
+        <h3>Aus einem Backup wiederherstellen</h3>
+        <ol>
+          <li>Öffne die <span class="ui">Einstellungen</span> und wähle unter „Backups“ <span class="ui">Aus Backup wiederherstellen</span>.</li>
+          <li>Wähle ein Backup. Bei jedem siehst du das Datum, wie viele Konten und Buchungen es enthält und wie viele dieser Konten geteilt sind.</li>
+          <li>Clearsum fragt <span class="ui">Dieses Backup wiederherstellen?</span> und erklärt, was sich ändert. Wähle <span class="ui">Wiederherstellen</span>.</li>
+        </ol>
+        <p>Deine Konten (mit ihren Buchungen und wiederkehrenden Posten) und deine Erinnerungen werden auf den Stand des Backups zurückgesetzt. Clearsum sichert vorher dein aktuelles Kontobuch, sodass du die Wiederherstellung rückgängig machen kannst. Konten, die du mit deinem Partner bzw. deiner Partnerin teilst, werden ebenfalls wiederhergestellt und automatisch wieder geteilt; die andere Person sieht die Änderung, und alles, was seit dem Backup von dir oder der anderen Person hinzugefügt oder geändert wurde, ist weg. Konten, die die andere Person mit dir teilt, ändern sich nicht. Bei aktivierter iCloud-Synchronisierung erreicht die Wiederherstellung auch deine anderen Geräte.</p>
+        <p>Um eine Kopie an einem beliebigen Ort aufzubewahren, sichere mit <span class="ui">Alle Konten exportieren …</span> jede Buchung als CSV-Datei.</p>
+      </section>
+
+      <section id="pro">
+        <h2>Clearsum Pro</h2>
+        <p>Clearsum kannst du kostenlos laden und nutzen. Clearsum Pro hebt die Limits auf und bietet zusätzlich den Steuerbericht und die Partnerfreigabe.</p>
+        <table class="limits">
+          <thead><tr><th scope="col"></th><th scope="col">Kostenlos</th><th scope="col">Clearsum Pro</th></tr></thead>
+          <tbody>
+            <tr><td>Konten</td><td>1</td><td>Unbegrenzt</td></tr>
+            <tr><td>Wiederkehrende Posten</td><td>3</td><td>Unbegrenzt</td></tr>
+            <tr><td>Erinnerungen</td><td>3</td><td>Unbegrenzt</td></tr>
+            <tr><td>Trends</td><td>Letzte 7 oder 30 Tage</td><td>1 Monat bis 2 Jahre</td></tr>
+            <tr><td>CSV- und Excel-Import</td><td>50 Zeilen pro Monat</td><td>Ohne Limit</td></tr>
+            <tr><td>Import von PDFs, Fotos, OFX und QIF</td><td>Nicht enthalten</td><td>Ohne Limit</td></tr>
+            <tr><td>Steuerbericht (PDF und CSV)</td><td>Nicht enthalten</td><td>Enthalten</td></tr>
+            <tr><td>Partnerfreigabe</td><td>Nicht enthalten</td><td>Enthalten</td></tr>
+            <tr><td>CSV-Export, Abgleich, eigene Kategorien, Backups, iCloud-Synchronisierung, App-Sperre, „Kontostände ausblenden“, Designs, alle Sprachen und Bedienungshilfen</td><td>Enthalten</td><td>Enthalten</td></tr>
+          </tbody>
+        </table>
+        <h3>Preis und kostenloser Probezeitraum</h3>
+        <p>Clearsum Pro kostet 3,99 US$ pro Monat oder 29,99 US$ pro Jahr (mit dem Jahresabo sparst du über 35 %), jeweils mit einem kostenlosen Probemonat. Ein Kauf gilt für deinen Mac, dein iPhone und dein iPad. Der App Store zeigt dir den Preis in deinem Land, bevor du bestätigst.</p>
+        <h3>Pro abonnieren</h3>
+        <ol>
+          <li>Öffne die <span class="ui">Einstellungen</span> und wähle <span class="ui">Clearsum Pro holen</span> oder wähle <span class="ui">Pro holen</span> bzw. <span class="ui">Clearsum Pro holen</span>, wenn du an ein Limit der kostenlosen Version stößt.</li>
+          <li>Wähle monatlich oder jährlich und dann <span class="ui">Kostenlos testen</span> (oder <span class="ui">Abonnieren</span>, wenn du den Probezeitraum schon genutzt hast).</li>
+          <li>Bestätige im App Store.</li>
+        </ol>
+        <p>Bei aktivierter Kaufanfrage zeigt Clearsum an, dass auf die Genehmigung gewartet wird, und Pro startet, sobald der Kauf genehmigt ist.</p>
+        <h3>Kündigen oder Abo wechseln</h3>
+        <p>Pro verlängert sich automatisch. Zum Kündigen oder Wechseln öffne <span class="ui">Einstellungen ▸ Clearsum Pro</span> und wähle <span class="ui">Abo verwalten</span> oder nutze „Abonnements“ in den Einstellungen deines Apple Accounts. Kündige spätestens 24 Stunden vor Ablauf des aktuellen Zeitraums oder des Probezeitraums, damit keine weitere Abbuchung erfolgt. Ein kostenloser Probezeitraum pro Apple Account.</p>
+        <h3>Käufe wiederherstellen</h3>
+        <p>Auf einem neuen Gerät oder wenn Pro nicht als aktiv angezeigt wird, öffne <span class="ui">Einstellungen ▸ Clearsum Pro</span> und wähle <span class="ui">Käufe wiederherstellen</span>. Du musst dabei mit dem Apple Account angemeldet sein, mit dem du das Abo abgeschlossen hast. Das Wiederherstellen ist kostenlos.</p>
+        <h3>Wenn Pro endet</h3>
+        <p><strong>Nichts wird gelöscht oder ausgeblendet.</strong> Jedes Konto bleibt in deinen Summen und lässt sich exportieren. Bis du wieder ein Abo abschließt, gilt:</p>
+        <ul>
+          <li>Dein erstes Konto (in der Reihenfolge der Liste) bleibt bearbeitbar; die anderen sind schreibgeschützt.</li>
+          <li>Deine 3 ältesten wiederkehrenden Posten laufen weiter; die anderen werden pausiert. Buchungen, die sie bereits eingetragen haben, bleiben in deinem Kontobuch.</li>
+          <li>Du kannst keine Erinnerungen über die 3 kostenlosen hinaus hinzufügen.</li>
+          <li>Dein Partner bzw. deine Partnerin kann geteilte Konten ansehen, aber nicht ändern.</li>
+        </ul>
+      </section>
+
+      <section id="mac">
+        <h2>Menüs und Kurzbefehle auf dem Mac</h2>
+        <h3>Menüleiste</h3>
+        <table class="keys">
+          <thead><tr><th scope="col">Befehl</th><th scope="col">Menü</th><th scope="col">Kurzbefehl</th></tr></thead>
+          <tbody>
+            <tr><td>Neue Ausgabe</td><td>Ablage</td><td><kbd>⌘</kbd> <kbd>N</kbd></td></tr>
+            <tr><td>Neue Einnahme</td><td>Ablage</td><td><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd></td></tr>
+            <tr><td>Neue Umbuchung</td><td>Ablage</td><td></td></tr>
+            <tr><td>Neuer wiederkehrender Posten</td><td>Ablage</td><td></td></tr>
+            <tr><td>Neue Erinnerung</td><td>Ablage</td><td></td></tr>
+            <tr><td>Neues Konto</td><td>Ablage</td><td></td></tr>
+            <tr><td>Neues Fenster</td><td>Ablage</td><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd></td></tr>
+            <tr><td>Importieren ▸ Aus Datei … / Aus Fotos …</td><td>Ablage</td><td></td></tr>
+            <tr><td>Alle Konten exportieren …</td><td>Ablage</td><td></td></tr>
+            <tr><td>Abgleichen …</td><td>Konto</td><td></td></tr>
+            <tr><td>Konten</td><td>Darstellung</td><td><kbd>⌘</kbd> <kbd>1</kbd></td></tr>
+            <tr><td>Wiederkehrend</td><td>Darstellung</td><td><kbd>⌘</kbd> <kbd>2</kbd></td></tr>
+            <tr><td>Erinnerungen</td><td>Darstellung</td><td><kbd>⌘</kbd> <kbd>3</kbd></td></tr>
+            <tr><td>Trends</td><td>Darstellung</td><td><kbd>⌘</kbd> <kbd>4</kbd></td></tr>
+            <tr><td>Berichte</td><td>Darstellung</td><td><kbd>⌘</kbd> <kbd>5</kbd></td></tr>
+            <tr><td>Rechner</td><td>Darstellung</td><td><kbd>⌘</kbd> <kbd>6</kbd></td></tr>
+            <tr><td>Kalender</td><td>Darstellung</td><td><kbd>⌘</kbd> <kbd>7</kbd></td></tr>
+            <tr><td>Einstellungen …</td><td>Clearsum</td><td><kbd>⌘</kbd> <kbd>,</kbd></td></tr>
+          </tbody>
+        </table>
+        <p>„Neue Ausgabe“, „Neue Einnahme“, „Neue Umbuchung“ und „Abgleichen …“ setzen ein geöffnetes Konto voraus. Die Kurzbefehle funktionieren auch auf einem iPad mit Tastatur.</p>
+        <h3>Kontextmenüs</h3>
+        <p>Klicke mit der rechten Maustaste (oder bei gedrückter Control-Taste) auf ein Konto, eine Buchung, einen wiederkehrenden Posten oder eine Erinnerung, um die Aktionen zu sehen, die du auf dem iPhone durch Gedrückthalten erreichst, etwa Bearbeiten, Als bestätigt markieren, Jetzt buchen, Pausieren, Archivieren, Exportieren und Löschen.</p>
+        <h3>Fenster</h3>
+        <p><span class="ui">Neues Fenster</span> öffnet ein weiteres Fenster, zum Beispiel um zwei Konten gleichzeitig zu sehen. Importe öffnen sich in einem eigenen Fenster <span class="ui">Import prüfen</span>, und die Einstellungen in einem eigenen Fenster.</p>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>Fehlerbehebung</h2>
+        <h3>Geräte werden nicht synchronisiert</h3>
+        <ol>
+          <li>Prüfe, ob jedes Gerät denselben Apple Account verwendet, iCloud aktiviert ist und genügend iCloud-Speicher frei ist.</li>
+          <li>Prüfe in den <span class="ui">Einstellungen</span> von Clearsum, ob <span class="ui">Mit iCloud synchronisieren</span> aktiviert ist und unter <span class="ui">Aktuell</span> „Wird synchronisiert“ steht. Wenn du die Option gerade erst aktiviert hast, beende Clearsum vollständig und öffne es erneut.</li>
+          <li>Aktualisiere Clearsum über den App Store auf jedem Gerät, das meldet, dass ein anderes Gerät eine neuere Version verwendet.</li>
+          <li>Warte bei guter Verbindung eine Minute. Große Importe dauern länger.</li>
+        </ol>
+        <h3>Erinnerungen kommen nicht an</h3>
+        <ol>
+          <li>Prüfe in den <span class="ui">Einstellungen</span> von Clearsum, ob <span class="ui">Rechnungserinnerungen</span> aktiviert ist. Meldet Clearsum, dass Mitteilungen deaktiviert sind, wähle auf dem Mac <span class="ui">Mitteilungen in den Systemeinstellungen erlauben</span> oder auf iPhone und iPad <span class="ui">Mitteilungen in den Einstellungen erlauben</span>.</li>
+          <li>Prüfe, ob die Rechnung ein Fälligkeitsdatum hat und, bei einer wiederkehrenden Rechnung, ob <span class="ui">Erinnern</span> aktiviert ist.</li>
+          <li>Prüfe, ob ein Fokus oder „Nicht stören“ Clearsum stummschaltet.</li>
+          <li>Aktiviere Mitteilungen auf jedem Gerät, auf dem du sie erhalten möchtest.</li>
+        </ol>
+        <h3>Ein Import enthält falsche Zeilen</h3>
+        <ul>
+          <li>Korrigiere die Zeile im Prüfbildschirm, bevor du importierst.</li>
+          <li>Fotografiere eine flach liegende Seite bei gleichmäßigem Licht und gerade von vorn, eine Seite pro Foto.</li>
+          <li>Werden Belastungen als Einzahlungen eingelesen, korrigiert Clearsum das bei Kartendateien meist selbst und sagt dir Bescheid. Falls nicht, bearbeite die Zeilen oder widerrufe den Import.</li>
+          <li>OFX-, QIF-, CSV- und Excel-Dateien deiner Bank lassen sich zuverlässiger importieren als Fotos.</li>
+        </ul>
+        <h3>Daten fehlen oder sind falsch</h3>
+        <p>Stelle unter <span class="ui">Einstellungen ▸ Backups ▸ Aus Backup wiederherstellen</span> einen früheren Stand wieder her (siehe <a href="#backups">Backups</a>). Clearsum sichert vorher dein aktuelles Kontobuch, sodass du zurückwechseln kannst.</p>
+        <h3>Clearsum Pro wird nicht als aktiv angezeigt</h3>
+        <ol>
+          <li>Öffne <span class="ui">Einstellungen ▸ Clearsum Pro</span> und wähle <span class="ui">Käufe wiederherstellen</span>.</li>
+          <li>Stell sicher, dass der App Store mit dem Apple Account angemeldet ist, mit dem du das Abo abgeschlossen hast.</li>
+          <li>Prüfe unter „Abonnements“ in deinem Apple Account, ob das Abo aktiv ist.</li>
+        </ol>
+        <h3>Etwas anderes funktioniert nicht</h3>
+        <p>Aktualisiere Clearsum, beende und öffne die App erneut und starte dein Gerät neu. Besteht das Problem weiter, <a href="#contact">schreib uns eine E-Mail</a>.</p>
+      </section>
+
+      <section id="privacy">
+        <h2>Datenschutz</h2>
+        <p>Das Datenschutzetikett von Clearsum im App Store lautet <strong>Keine Daten erfasst</strong>. Dein Kontobuch bleibt auf deinen Geräten und, bei aktivierter iCloud-Synchronisierung, in deiner eigenen privaten iCloud, auf die wir keinen Zugriff haben. Es gibt kein Clearsum-Konto, das du anlegen müsstest, keinen Bank-Login, keine Werbung, kein Tracking und keine Analyse.</p>
+        <p><a href="/privacy/clearsum/de/">Vollständige Datenschutzerklärung lesen →</a></p>
+      </section>
+
+      <section id="contact">
+        <h2>Kontakt und Support</h2>
+        <p>Clearsum wird von einer einzigen Person entwickelt. Wir lesen jede E-Mail und antworten so schnell wie möglich. Bitte gib Folgendes an:</p>
+        <ul>
+          <li>Dein Gerät (zum Beispiel MacBook Air, iPhone 16 oder iPad Air) und seine macOS-, iOS- oder iPadOS-Version</li>
+          <li>Deine Clearsum-Version (in den Einstellungen unter „Info“)</li>
+          <li>Was du getan hast, was du erwartet hast und was passiert ist</li>
+          <li>Wenn möglich ein Bildschirmfoto, mit aktiviertem „Kontostände ausblenden“</li>
+        </ul>
+        <p class="tip"><strong>Schick uns niemals</strong> Kontoauszüge, Kontonummern, Passwörter oder andere Finanzdaten. Wir werden nie danach fragen.</p>
+        <p class="toplink"><a href="#top">Nach oben ↑</a></p>
+      </section>
+      </div>
+    </div>
+<script>
+{
+  const root = document.documentElement, KEY = "clearsum-guide-os";
+  const btns = document.querySelectorAll(".seg button");
+  const setOS = v => {
+    if (v === "all") root.removeAttribute("data-os"); else root.setAttribute("data-os", v);
+    btns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.set === v)));
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+  };
+  btns.forEach(b => b.addEventListener("click", () => setOS(b.dataset.set)));
+  try { const saved = localStorage.getItem(KEY); if (saved) setOS(saved); } catch (e) {}
+
+  const q = document.getElementById("q"), sections = [...document.querySelectorAll(".guide-body > section")];
+  const none = document.getElementById("no-results");
+  const tocLinks = [...document.querySelectorAll(".toc a")];
+  const clearMarks = () => document.querySelectorAll("mark.hit").forEach(m => m.replaceWith(document.createTextNode(m.textContent)));
+  const markIn = (el, term) => {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const hits = [];
+    while (walker.nextNode()) { const n = walker.currentNode; if (n.nodeValue.toLowerCase().includes(term)) hits.push(n); }
+    hits.forEach(n => {
+      const i = n.nodeValue.toLowerCase().indexOf(term), r = document.createRange();
+      r.setStart(n, i); r.setEnd(n, i + term.length);
+      const m = document.createElement("mark"); m.className = "hit"; r.surroundContents(m);
+    });
+  };
+  let t;
+  q.addEventListener("input", () => {
+    clearTimeout(t);
+    t = setTimeout(() => {
+      clearMarks(); sections.forEach(s => s.normalize());
+      const term = q.value.trim().toLowerCase();
+      let shown = 0;
+      sections.forEach(s => {
+        const hit = !term || s.textContent.toLowerCase().includes(term);
+        s.classList.toggle("search-hidden", !hit);
+        const link = tocLinks.find(a => a.getAttribute("href") === "#" + s.id);
+        if (link) link.parentElement.classList.toggle("search-hidden", !hit);
+        if (hit) { shown++; if (term.length > 1) markIn(s, term); }
+      });
+      none.style.display = shown ? "none" : "block";
+    }, 150);
+  });
+  const box = document.getElementById("toc-box");
+  const fold = () => { if (window.matchMedia("(max-width:860px)").matches) box.removeAttribute("open"); else box.setAttribute("open", ""); };
+  fold(); window.matchMedia("(max-width:860px)").addEventListener("change", fold);
+}
+</script>
+
+    <div class="contact-card">
+      <div class="contact-info">
+        <p class="label">Kontakt</p>
+        <a href="mailto:akavjahcreations@gmail.com">akavjahcreations@gmail.com</a>
+      <p class="addr-label">Postanschrift</p>
+      <p class="addr">Akavjah Creations<br>PO Box 220300<br>Chantilly, VA 20153<br>United States</p>
+      </div>
+      <img class="contact-logo" src="/brand/logo-small.png" alt="Akavjah Creations">
+    </div>
+  </main>
+  <footer class="site">
+    <div class="social"><a href="https://www.instagram.com/akavjahcreations" aria-label="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a><a href="https://youtube.com/@akavjahcreations" aria-label="YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1EWzXR3XZo/" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M14 8h-1.5a2 2 0 0 0-2 2v2H8v2h2.5v6h2v-6H15l.4-2h-2.9v-1.5a.5.5 0 0 1 .5-.5H14z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@akavjah.creations" aria-label="TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M13 7v7.3a2.3 2.3 0 1 1-1.8-2.24V7H13z" fill="currentColor" stroke="none"/><path d="M13 7c.3 1.5 1.5 2.5 3 2.7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    <nav class="langs" aria-label="Languages"><a href="../en/" lang="en" hreflang="en">English</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../de/" lang="de" hreflang="de" aria-current="true">Deutsch</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav>
+    <p class="copy">© 2026 Akavjah Creations<sup class="tm">™</sup></p>
+    <p class="tagline">Gebaut von einem ehemaligen Skeptiker – Prompt für Prompt.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clearsum — Mac、iPhone、iPadのためのプライベートな出納帳</title>
+  <meta name="description" content="ClearsumはMac、iPhone、iPadのためのプライベートな出納帳アプリ。使えるお金と支払い予定がわかり、口座を明細書と照合できます。銀行へのログインも広告もトラッキングもなし。">
+  <link rel="canonical" href="https://www.akavjah.com/applications/clearsum/ja/">
+  <link rel="alternate" hreflang="en" href="https://www.akavjah.com/applications/clearsum/en/" />
+  <link rel="alternate" hreflang="fr" href="https://www.akavjah.com/applications/clearsum/fr/" />
+  <link rel="alternate" hreflang="it" href="https://www.akavjah.com/applications/clearsum/it/" />
+  <link rel="alternate" hreflang="es" href="https://www.akavjah.com/applications/clearsum/es/" />
+  <link rel="alternate" hreflang="de" href="https://www.akavjah.com/applications/clearsum/de/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.akavjah.com/applications/clearsum/pt/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.akavjah.com/applications/clearsum/zh/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.akavjah.com/applications/clearsum/zh-hant/" />
+  <link rel="alternate" hreflang="ja" href="https://www.akavjah.com/applications/clearsum/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://www.akavjah.com/applications/clearsum/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.akavjah.com/applications/clearsum/en/" />
+  <link rel="icon" href="/brand/favicon.ico" sizes="any">
+  <link rel="icon" href="/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <!-- TODO(launch): Smart App Banner. clearsum_launch.py turns this on with the real ID. -->
+  <!--CS-BANNER <meta name="apple-itunes-app" content="app-id=APP_ID_TODO"> CS-BANNER-->
+  <meta property="og:title" content="Clearsum — Mac、iPhone、iPadのためのプライベートな出納帳">
+  <meta property="og:description" content="ClearsumはMac、iPhone、iPadのためのプライベートな出納帳アプリ。使えるお金と支払い予定がわかり、口座を明細書と照合できます。銀行へのログインも広告もトラッキングもなし。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.akavjah.com/applications/clearsum/ja/">
+  <meta property="og:image" content="https://www.akavjah.com/applications/clearsum/media/og-clearsum-ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.akavjah.com/applications/clearsum/media/og-clearsum-ja.jpg">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Clearsumは銀行に接続しますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。Clearsumが銀行のログイン情報を求めたり、お金を移動したりすることはありません。取引は自分で入力するか、銀行の明細書やファイルをインポートします。"}}, {"@type": "Question", "name": "私のお金の情報は誰が見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "あなただけです。データはあなたのデバイスにとどまり、同期をオンにした場合はあなた自身のプライベートなiCloudにも保存されますが、私たちはアクセスできません。パートナー共有では、パートナーが見られるのはあなたが共有を選んだ口座だけです。"}}, {"@type": "Question", "name": "どのデバイスで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "macOS 15以降のMac、iOS 18以降のiPhone、iPadOS 18以降のiPadで使えます。"}}, {"@type": "Question", "name": "Clearsum Proの支払いをやめるとどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "削除されたり非表示になったりするものはなく、引き続きすべてをエクスポートできます。再登録するまで、無料版の上限を超えた項目は読み取り専用になり、古い順に3件を超える定期取引は一時停止します。"}}, {"@type": "Question", "name": "データを書き出せますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、無料でできます。1つの口座またはすべての口座を、全履歴を含むCSVスプレッドシートとしてエクスポートできます。Clearsumは毎日デバイスにバックアップも作成し、直近30件のどれからでも復元できます。"}}, {"@type": "Question", "name": "共有相手にもClearsum Proは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。Clearsum Proが必要なのは、パートナー共有を設定する人だけです。"}}, {"@type": "Question", "name": "Clearsumはどの言語に対応していますか？", "acceptedAnswer": {"@type": "Answer", "text": "英語、スペイン語、ポルトガル語（ブラジル）、フランス語、ドイツ語、イタリア語、日本語、韓国語、中国語（繁体字）、中国語（簡体字）に対応しています。"}}, {"@type": "Question", "name": "Clearsumは税務ソフトですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。控除対象に設定した取引を一覧にします。何が控除対象になるかを判断したり、税務上のアドバイスをしたりするものではありません。"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Clearsum", "applicationCategory": "FinanceApplication", "operatingSystem": "iOS 18.0 or later, iPadOS 18.0 or later, macOS 15.0 or later", "description": "ClearsumはMac、iPhone、iPadのためのプライベートな出納帳アプリ。使えるお金と支払い予定がわかり、口座を明細書と照合できます。銀行へのログインも広告もトラッキングもなし。", "url": "https://www.akavjah.com/applications/clearsum/ja/", "image": "https://www.akavjah.com/applications/clearsum/media/icon-clearsum.png", "inLanguage": ["en", "fr", "it", "es", "de", "pt-BR", "zh-Hans", "zh-Hant", "ja", "ko"], "publisher": {"@type": "Organization", "name": "Akavjah Creations", "url": "https://www.akavjah.com/"}, "offers": [{"@type": "Offer", "name": "Clearsum", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Clearsum Pro (monthly)", "price": "3.99", "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "3.99", "priceCurrency": "USD", "billingDuration": "P1M"}}, {"@type": "Offer", "name": "Clearsum Pro (yearly)", "price": "29.99", "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "29.99", "priceCurrency": "USD", "billingDuration": "P1Y"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akavjah Creations", "item": "https://www.akavjah.com/"}, {"@type": "ListItem", "position": 2, "name": "アプリ", "item": "https://www.akavjah.com/applications/ja/"}, {"@type": "ListItem", "position": 3, "name": "Clearsum", "item": "https://www.akavjah.com/applications/clearsum/ja/"}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --bg:#0F1424; --ink:#EAEAF2; --muted:#98A0B8; --accent:#FFC85C;
+  --ring:#4A557E; --line:#242C48; --maxw:680px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+    "PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,
+    "Apple SD Gothic Neo","Malgun Gothic","Microsoft YaHei",sans-serif;
+  line-height:1.7; font-size:17px;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline; text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:0 22px}
+header.site{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:22px 0 0;
+}
+.brand{display:flex; align-items:center; gap:11px; color:var(--ink)}
+.brand svg{display:block}
+.brand .word{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:600; font-size:12px; letter-spacing:.32em; text-transform:uppercase;
+}
+.sitenav{display:flex; gap:22px; font-size:14.5px}
+.sitenav a{color:var(--muted)}
+.sitenav a:hover{color:var(--accent); text-decoration:none}
+.sitenav a[aria-current="page"]{color:var(--accent); font-weight:600}
+.brand-logo{height:34px; width:auto; display:block; border-radius:8px}
+.crumb{
+  margin:52px 0 10px; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--accent);
+}
+h1{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:700; font-size:clamp(28px,6vw,40px); line-height:1.22;
+  margin:0 0 18px; letter-spacing:.01em;
+}
+.lede{color:var(--muted); font-size:18px; margin:0 0 8px}
+.updated{color:var(--muted); font-size:14px; margin:14px 0 0}
+main{padding-bottom:8px}
+section{margin-top:52px}
+h2{
+  font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:600; font-size:20px; margin:0 0 14px; display:flex; align-items:center; gap:10px;
+}
+h2::before{
+  content:""; width:11px; height:11px; border-radius:50%;
+  border:2px solid var(--ring); flex:none;
+  background:radial-gradient(circle at 78% 22%, var(--accent) 0 32%, transparent 34%);
+}
+p{margin:0 0 14px}
+ol,ul{margin:0 0 14px; padding-left:1.4em}
+li{margin:6px 0}
+ol li::marker{color:var(--accent); font-weight:600}
+ul li::marker{color:var(--ring)}
+details{
+  border-top:1px solid var(--line); padding:14px 2px;
+}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{
+  cursor:pointer; font-weight:600; list-style:none;
+  display:flex; justify-content:space-between; align-items:center; gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+"; color:var(--accent); font-weight:600; font-size:18px; flex:none}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 2px; color:var(--muted)}
+.note{color:var(--muted)}
+.contact-card{
+  margin-top:56px; padding:26px 24px; border:1px solid var(--line); border-radius:14px;
+  background:linear-gradient(160deg, rgba(255,200,92,.05), rgba(255,200,92,0) 55%);
+  display:flex; align-items:center; gap:20px; flex-wrap:wrap;
+}
+.contact-card .contact-logo{
+  flex:none; width:128px; height:128px; border-radius:22px; box-shadow:0 8px 22px rgba(0,0,0,.4);
+}
+.contact-card .contact-info{flex:1 1 200px; min-width:0}
+.contact-card .label{
+  font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin:0 0 6px;
+}
+.contact-card a{font-size:19px; font-weight:600; word-break:break-all}
+.contact-card .addr-label{
+  font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:20px 0 6px;
+}
+.contact-card .addr{font-size:14.5px; color:var(--ink); line-height:1.6; margin:0}
+.tm{font-size:.5em; vertical-align:super; margin-left:2px; font-weight:400; letter-spacing:0}
+footer.site{margin-top:56px; padding:26px 0 44px; border-top:1px solid var(--line)}
+.langs{display:flex; flex-wrap:wrap; gap:6px 16px; font-size:14px; margin:0 0 20px}
+.social{display:flex; gap:14px; margin:0 0 18px}
+.social a{color:var(--muted); display:flex; align-items:center}
+.social a:hover{color:var(--accent)}
+.langs a{color:var(--muted)}
+.langs a:hover{color:var(--accent)}
+.langs a[aria-current="true"]{color:var(--accent); font-weight:600; text-decoration:none}
+.copy{color:var(--muted); font-size:13.5px; margin:0}
+.tagline{color:var(--muted); font-size:13.5px; font-style:italic; margin:4px 0 0}
+
+/* Clearsum pages — sits on the site's shared base styles.
+   VOICE  calm, premium, plain words; money without anxiety.
+   IDEA   a clean register page: ruled lines, right-aligned figures, one running total.
+   COLOUR the site's night navy and gold chrome; Clearsum's own blue for the app.
+   TYPE   site wordmark/nav as-is; Clearsum headings in the system face (SF Pro on Apple devices).
+   LAYOUT wider 1080px column for the product page; text stays under ~70 characters. */
+:root{--app:#7EA2FF; --app-strong:#3D6BF2; --app-soft:rgba(126,162,255,.10); --card:#151B30; color-scheme:dark}
+header.site{flex-wrap:wrap; row-gap:12px}
+.sitenav{flex-wrap:wrap; gap:6px 18px}
+.wrap-app{max-width:1080px}
+.cs-sys{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","PingFang TC","Hiragino Sans","Apple SD Gothic Neo","Microsoft YaHei",sans-serif}
+.cs h1,.cs h2,.cs h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,
+  "PingFang SC","PingFang TC","Hiragino Sans","Apple SD Gothic Neo","Microsoft YaHei",sans-serif; letter-spacing:-.01em}
+.cs h2::before{display:none}
+.cs section{margin-top:0}
+.kicker{color:var(--app); font-weight:600; font-size:15px; margin:0 0 10px}
+.cs-hero{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:48px; align-items:center; padding:64px 0 24px}
+.cs-hero h1{font-size:clamp(34px,5.4vw,56px); line-height:1.06; margin:0 0 20px; text-wrap:balance}
+.cs-hero .lede{font-size:18.5px; color:var(--muted); max-width:34em}
+/* App icon: the 512 px art already has the rounded-square shape (≈22.4% corners) inside a
+   transparent ~10% margin, so the shadow follows the shape (drop-shadow) and a negative left
+   margin lines the visible icon up with the text column. */
+.cs-app-id{display:flex; align-items:center; gap:12px; margin:0 0 26px}
+.cs-app-id img,.cs-title img,.app-card img{flex:none; display:block; filter:drop-shadow(0 10px 22px rgba(0,0,0,.5)) drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+.cs-app-id img{width:168px; height:168px; margin-left:-16px}
+.cs-app-id b{display:block; font-size:32px; line-height:1.15; letter-spacing:-.01em}
+.cs-app-id span{color:var(--muted); font-size:15px}
+.cs-title{display:flex; align-items:center; gap:10px; margin:0 0 16px}
+.cs-title img{width:96px; height:96px; margin-left:-9px}
+.cs-title h1{margin:0!important; min-width:0}
+.cs-cta{display:flex; flex-wrap:wrap; align-items:center; gap:14px 20px; margin:28px 0 0}
+.cs-soon{display:inline-flex; align-items:center; gap:10px; margin:0; padding:11px 18px; border-radius:12px;
+  border:1px solid var(--app); color:var(--ink); font-weight:600; font-size:15.5px; background:var(--app-soft)}
+.cs-soon svg{flex:none; color:var(--app)}
+.cs-badge img{height:54px; width:auto; display:block}
+.cs-more{font-weight:600}
+.cs-fine{color:var(--muted); font-size:14px; margin:14px 0 0}
+.cs-hero-media{position:relative; padding-bottom:36px}
+.cs-hero-media .mac{width:100%; height:auto; display:block; border-radius:12px; box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.cs-hero-media .phone{position:absolute; right:-10px; bottom:0; width:27%; height:auto; border-radius:22px;
+  box-shadow:0 20px 44px rgba(0,0,0,.6); border:1px solid var(--line)}
+.cs-trust{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:44px 0 0;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.cs-trust div{padding:20px 18px 20px 0}
+.cs-trust div+div{padding-left:18px; border-left:1px solid var(--line)}
+.cs-trust b{display:block; font-size:16px}
+.cs-trust span{color:var(--muted); font-size:14px; line-height:1.5; display:block; margin-top:2px}
+.cs-feature{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:56px; align-items:center; margin-top:110px}
+.cs-feature.flip .cs-copy{order:2}
+.cs-feature h2,.cs-band h2{font-size:clamp(26px,3.6vw,38px); line-height:1.12; margin:0 0 16px; display:block; text-wrap:balance}
+.cs-copy p{color:var(--muted)}
+.cs-copy p strong{color:var(--ink)}
+.cs-copy ul{color:var(--muted)}
+.cs-figure{margin:0}
+.cs-figure img{width:100%; height:auto; display:block; border-radius:14px; box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.cs-figure.phone{max-width:260px; margin:0 auto}
+.cs-figure.phone img{border-radius:30px; border:1px solid var(--line)}
+.cs-note{font-size:14px; color:var(--muted); border-left:2px solid var(--app); padding-left:12px; margin-top:16px}
+.cs-extras{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:28px}
+.cs-extras div{border:1px solid var(--line); border-radius:14px; padding:18px 18px 16px; background:var(--card)}
+.cs-extras b{display:block; margin-bottom:4px}
+.cs-extras span{color:var(--muted); font-size:14.5px; line-height:1.5}
+.cs .cs-band{margin-top:110px}
+.cs-band>p{color:var(--muted); max-width:44em}
+.keys{width:100%; border-collapse:collapse; margin:22px 0 8px; font-size:15.5px}
+.keys th{text-align:left; font-size:13px; color:var(--muted); font-weight:600; padding:0 12px 8px 0; border-bottom:1px solid var(--line)}
+.keys td{padding:11px 12px 11px 0; border-bottom:1px solid var(--line); vertical-align:top}
+.keys td:first-child{white-space:nowrap; width:1%}
+kbd{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; font-size:14px; display:inline-block; min-width:1.7em;
+  text-align:center; padding:2px 7px; border:1px solid var(--ring); border-bottom-width:2px; border-radius:6px; color:var(--ink); background:var(--card)}
+.cs-mac{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:48px; align-items:start; margin-top:30px}
+.checks{list-style:none; padding:0; margin:18px 0 0}
+.checks li{position:relative; padding-left:28px; margin:10px 0; color:var(--muted)}
+.checks li strong{color:var(--ink)}
+.checks li::before{content:""; position:absolute; left:2px; top:.5em; width:12px; height:7px; border-left:2px solid var(--app);
+  border-bottom:2px solid var(--app); transform:rotate(-45deg)}
+.plans{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin-top:28px}
+.plan{border:1px solid var(--line); border-radius:18px; padding:26px 24px; background:var(--card); display:flex; flex-direction:column}
+.plan.pro{border-color:var(--app); box-shadow:0 0 0 1px var(--app) inset}
+.plan h3{font-size:21px; margin:0}
+.plan .price{font-size:30px; font-weight:700; margin:10px 0 2px; line-height:1.2}
+.plan .price small{font-size:15px; font-weight:500; color:var(--muted)}
+.plan .sub{color:var(--muted); font-size:14.5px; margin:0}
+.plan .tag{display:inline-block; margin-top:10px; padding:4px 10px; border-radius:999px; background:var(--app-soft);
+  color:var(--app); font-size:13.5px; font-weight:600; align-self:flex-start}
+.cs-small{color:var(--muted); font-size:14px; margin-top:18px}
+.cs-faq{max-width:760px}
+.cs-final{margin-top:110px; padding:44px 36px; border-radius:22px; border:1px solid var(--line);
+  background:linear-gradient(150deg, rgba(126,162,255,.14), rgba(126,162,255,0) 60%), var(--card); text-align:center}
+.cs-final h2{font-size:clamp(26px,3.6vw,36px); margin:0 0 10px; display:block}
+.cs-final p{color:var(--muted); margin:0 auto; max-width:34em}
+.cs-final .cs-cta{justify-content:center}
+.ph-note{font-size:12.5px; color:var(--muted); margin:8px 0 0; text-align:center}
+@media (max-width:860px){
+  .cs-hero,.cs-feature,.cs-mac{grid-template-columns:minmax(0,1fr); gap:30px}
+  .cs-feature.flip .cs-copy{order:0}
+  .cs-feature{margin-top:80px}
+  .cs-trust,.cs-extras{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cs-trust div:nth-child(3){padding-left:0; border-left:0}
+  .cs-trust div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:560px){
+  .plans,.cs-extras{grid-template-columns:minmax(0,1fr)}
+  .cs-trust{grid-template-columns:minmax(0,1fr)}
+  .cs-trust div,.cs-trust div+div{padding-left:0; border-left:0}
+  .cs-trust div+div{border-top:1px solid var(--line)}
+  .cs-final{padding:32px 20px}
+  .cs-hero-media .phone{right:0}
+  .cs-app-id img{width:120px; height:120px; margin-left:-12px}
+  .cs-app-id b{font-size:28px}
+}
+@media (max-width:420px){
+  .cs-title img{width:80px; height:80px; margin-left:-8px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important; scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* Applications hub */
+.hub-h1{margin-top:64px}
+.apps-intro{color:var(--muted); font-size:16px; margin:10px 0 0; max-width:36em}
+.app-cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:18px; margin-top:32px}
+.app-card{min-width:0; padding:24px; border:1px solid var(--line); border-radius:16px; display:flex; flex-direction:column; gap:10px;
+  color:var(--ink); text-decoration:none; transition:border-color .15s}
+a.app-card:hover,a.app-card:focus-visible{border-color:var(--app); text-decoration:none}
+.app-card img{width:120px; height:120px; margin:-6px 0 -4px -12px}
+.app-card .a-name{font-family:"Chakra Petch",sans-serif; font-weight:700; font-size:20px}
+.app-card .a-blurb{color:var(--muted); font-size:14.5px; line-height:1.5}
+.app-card .a-plat{color:var(--muted); font-size:13.5px}
+.app-card .a-soon{margin-top:6px; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:600}
+.app-card .a-cta{margin-top:auto; color:var(--accent); font-weight:600; font-size:15px}
+.app-card.later{border-style:dashed; border-color:var(--ring); align-items:center; justify-content:center; text-align:center;
+  color:var(--muted); font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; font-weight:600}
+.apps-promise{margin-top:48px; color:var(--muted); font-size:15px; max-width:40em}
+/* User guide */
+.guide-top{padding:56px 0 8px; max-width:760px}
+.guide-top h1{font-size:clamp(32px,5vw,46px); line-height:1.08; margin:0 0 16px}
+.guide-tools{display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center; margin:26px 0 0; padding:16px 0;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.guide-tools label{font-size:14px; color:var(--muted)}
+.guide-search{flex:1 1 260px; display:flex; align-items:center; gap:10px}
+.guide-search input{flex:1; min-width:0; font:inherit; font-size:16px; color:var(--ink); background:var(--card);
+  border:1px solid var(--ring); border-radius:10px; padding:10px 12px}
+.guide-search input:focus-visible{outline:2px solid var(--app); outline-offset:2px}
+.seg{display:inline-flex; border:1px solid var(--ring); border-radius:10px; overflow:hidden}
+.seg button{font:inherit; font-size:14px; color:var(--muted); background:transparent; border:0; padding:9px 14px; min-height:40px; cursor:pointer}
+.seg button+button{border-left:1px solid var(--ring)}
+.seg button[aria-pressed="true"]{background:var(--app-soft); color:var(--ink); font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--app); outline-offset:-2px}
+.guide{display:grid; grid-template-columns:230px minmax(0,1fr); gap:48px; margin-top:34px; align-items:start}
+.toc{position:sticky; top:20px; max-height:calc(100vh - 40px); overflow:auto; font-size:14.5px; padding-right:6px}
+.toc summary{font-weight:600; margin-bottom:6px}
+.toc ol{list-style:none; padding:0; margin:0}
+.toc li{margin:0}
+.toc a{display:block; color:var(--muted); padding:5px 0; line-height:1.35}
+.toc a:hover{color:var(--accent); text-decoration:none}
+.guide-body{max-width:740px}
+.guide-body>section{margin-top:0; padding-top:30px; border-top:1px solid var(--line); margin-bottom:34px}
+.guide-body>section:first-of-type{border-top:0; padding-top:0}
+.guide-body h2{font-size:clamp(23px,3vw,28px); margin:0 0 12px; display:block}
+.guide-body h3{font-size:18px; margin:26px 0 8px}
+.guide-body p,.guide-body li{color:#C9CDDB}
+.guide-body strong{color:var(--ink)}
+.guide-body ol{padding-left:1.5em}
+.os{border:1px solid var(--line); border-radius:12px; padding:12px 16px 4px; margin:12px 0 14px; background:var(--card)}
+.os>.os-label{font-size:13px; font-weight:700; color:var(--app); margin:0 0 4px}
+.os ol,.os ul{margin-bottom:8px}
+.ui{font-weight:600; color:var(--ink)}
+.tip{border-left:2px solid var(--app); padding:2px 0 2px 14px; color:var(--muted)!important; margin:14px 0}
+.shot{margin:16px 0 18px}
+.shot img{display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--line)}
+.shot.narrow img{max-width:280px; border-radius:24px}
+.shot figcaption{font-size:13px; color:var(--muted); margin:8px 0 0}
+/* Mac + iPhone/iPad pair: flex-grow = each image's aspect ratio, so both shots come out about
+   the same height side by side (Mac wider, phone narrower); stacked, Mac first, on narrow screens.
+   The device filter hides one figure and the other takes the row. */
+.shot-pair{display:flex; gap:20px; align-items:flex-start; margin:16px 0 18px}
+.shot-pair .shot{margin:0; min-width:0; flex:1.6 1 0}
+.shot-pair .shot.narrow{flex:.46 1 0}
+.shot-pair .shot.tablet{flex:1.333 1 0}
+.shot-pair .shot.narrow img{border-radius:18px}
+@media (max-width:600px){
+  .shot-pair{flex-direction:column; gap:16px}
+  .shot-pair .shot,.shot-pair .shot.narrow,.shot-pair .shot.tablet{flex:none; width:100%}
+  .shot-pair .shot.narrow img{border-radius:24px}
+}
+.limits{width:100%; border-collapse:collapse; font-size:15px; margin:12px 0 16px}
+.limits th,.limits td{text-align:left; padding:9px 10px 9px 0; border-bottom:1px solid var(--line); vertical-align:top}
+.limits th{font-size:13px; color:var(--muted); font-weight:600}
+.limits td{color:#C9CDDB}
+.no-results{display:none; color:var(--muted); padding:20px 0}
+.toplink{font-size:14px; margin:8px 0 0}
+html[data-os="touch"] [data-os="mac"], html[data-os="mac"] [data-os="touch"]{display:none}
+.search-hidden{display:none!important}
+mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padding:0 1px}
+@media (max-width:860px){
+  .guide{grid-template-columns:minmax(0,1fr); gap:10px}
+  .toc{position:static; max-height:none; border:1px solid var(--line); border-radius:12px; padding:12px 16px}
+}
+@media (max-width:600px){
+  .limits{font-size:13.5px}
+  .keys{font-size:14.5px}
+  .keys td:first-child{white-space:normal; width:auto}
+  .keys td:has(kbd){white-space:nowrap; width:1%}
+}
+/* A screenshot's <picture> wrapper takes no box of its own: the img inside keeps every layout rule. */
+.cs picture{display:contents}
+/* Partner Sharing: before screen → what happens in between → after screen. */
+.cs-share{margin-top:110px}
+.cs-share .cs-copy{max-width:44em}
+.cs-share-strip{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr); gap:36px; align-items:center; margin-top:34px}
+.cs-share-strip figcaption{text-align:center; color:var(--muted); font-size:14px; margin-top:12px}
+.cs-share-steps{list-style:none; counter-reset:step; padding:0; margin:0; display:flex; flex-direction:column; gap:22px}
+.cs-share-steps li{counter-increment:step; position:relative; padding:14px 16px 14px 58px; border:1px solid var(--line);
+  border-radius:14px; background:var(--card)}
+.cs-share-steps li::before{content:counter(step); position:absolute; left:16px; top:14px; width:28px; height:28px; border-radius:50%;
+  background:var(--app-strong); color:#fff; font-weight:700; font-size:14px; line-height:28px; text-align:center}
+.cs-share-steps li+li::after{content:""; position:absolute; left:29px; top:-22px; width:2px; height:22px; background:var(--app); opacity:.6}
+.cs-share-steps b{display:block; font-size:15.5px}
+.cs-share-steps span{display:block; color:var(--muted); font-size:14px; line-height:1.5; margin-top:2px}
+@media (max-width:860px){
+  .cs-share{margin-top:80px}
+  .cs-share-strip{grid-template-columns:minmax(0,1fr); gap:28px}
+}
+
+/* CJK headings break between phrases, never mid-word: ja/zh phrases are wrapped by the build
+   (.cs-ph); Korean keeps its space-separated words whole. */
+.cs-cjk{min-width:0}
+.cs-ph{display:inline-block; max-width:100%}
+:lang(ko) h1,:lang(ko) h2,:lang(ko) h3{word-break:keep-all}
+</style>
+</head>
+<body>
+<div class="wrap wrap-app">
+  <header class="site">
+    <a class="brand" href="/ja/"><img class="brand-logo" src="/brand/logo-small.png" alt="Akavjah Creations"><span class="word">Akavjah Creations<sup class="tm">™</sup></span></a>
+    <nav class="sitenav"><a href="/ja/">ホーム</a><a href="/games/ja/">ゲーム</a><a href="/applications/ja/" aria-current="page">アプリ</a><a href="/support/ja/">サポート</a><a href="/privacy/ja/">プライバシー</a></nav>
+  </header>
+  <main class="cs">
+<div class="cs-hero">
+      <div>
+        <div class="cs-app-id"><img src="/applications/clearsum/media/icon-clearsum.png" alt="" width="168" height="168"><div><b>Clearsum</b><span>Mac、iPhone、iPad</span></div></div>
+        <h1><span class="cs-cjk"><span class="cs-ph">お金の今が、</span><span class="cs-ph">毎日わかる。</span></span></h1>
+        <p class="lede">Clearsumは、Mac、iPhone、iPadのためのプライベートな出納帳アプリです。支出と収入を記録し、これから来る請求や給与を確認して、口座ごとに明細書と照合できます。銀行に接続することはなく、私たちがあなたのデータを見ることもありません。</p>
+        <div class="cs-cta"><!--CS-SOON--><p class="cs-soon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>App Storeで近日公開</p><!--/CS-SOON--><!--CS-LIVE <a class="cs-badge" href="https://apps.apple.com/app/idAPP_ID_TODO"><img alt="Download on the App Store" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/ja-jp" height="54"></a> CS-LIVE--><a class="cs-more" href="#features">機能を見る ↓</a></div>
+        <p class="cs-fine">Clearsum Proは1か月間無料で試せます。いつでも解約でき、そのまま無料のClearsumを使い続けられます。</p>
+      </div>
+      <div class="cs-hero-media">
+        <picture><source type="image/avif" srcset="/applications/clearsum/media/hero-mac-ja.avif"><img class="mac" src="/applications/clearsum/media/hero-mac-ja.jpg" width="1440" height="900" alt="MacのClearsum：上部に利用可能額と純資産が表示され、その下に口座の一覧がある口座画面。" fetchpriority="high"></picture>
+        <picture><source type="image/avif" srcset="/applications/clearsum/media/hero-iphone-ja.avif"><img class="phone" src="/applications/clearsum/media/hero-iphone-ja.jpg" width="440" height="956" alt="iPhoneのClearsum：取引ごとに残高が表示される普通預金口座の出納帳。" fetchpriority="high"></picture>
+      </div>
+    </div>
+
+    <div class="cs-trust">
+      <div><b>データの収集なし</b><span>App StoreでのClearsumのプライバシーラベルです。</span></div>
+      <div><b>銀行へのログイン不要</b><span>取引はすべて自分で入力またはインポートします。</span></div>
+      <div><b>広告もトラッキングもなし</b><span>解析なし。データを販売することもありません。</span></div>
+      <div><b>Mac、iPhone、iPad</b><span>あなた自身のiCloudで同期。</span></div>
+    </div>
+
+    <div class="cs-feature" id="features">
+      <div class="cs-copy">
+        <p class="kicker">合計</p>
+        <h2><span class="cs-cjk"><span class="cs-ph">使えるお金が、</span><span class="cs-ph">すぐわかる。</span></span></h2>
+        <p>口座画面には2つの合計が表示されます。<strong>利用可能額</strong>は、普通預金、貯蓄預金、現金の口座の合計です。<strong>純資産</strong>は、すべての口座を合計し、借りている金額を差し引いたものです。</p>
+        <p>長期の貯蓄口座や昔のローンなど、どちらの合計にも含めたくない口座は、<strong>合計に含める</strong>をオフにします。クレジットカードでは<strong>利用可能額から差し引く</strong>をオンにすると、支払い後に残る金額がわかります。</p>
+        <p>概要には、過去90日間の純資産の推移、すべての口座、最近のアクティビティ、今後30日間の支払い予定が表示されます。</p>
+      </div>
+      <figure class="cs-figure phone"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-totals-iphone-ja.avif"><img src="/applications/clearsum/media/feat-totals-iphone-ja.jpg" width="440" height="956" alt="iPhoneの口座画面。普通預金、貯蓄預金、クレジットカードの口座一覧の上に、利用可能額と純資産が表示されています。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <div class="cs-feature flip">
+      <div class="cs-copy">
+        <p class="kicker">出納帳</p>
+        <h2><span class="cs-cjk"><span class="cs-ph">今の残高も、</span><span class="cs-ph">予定を反映した残高も。</span></span></h2>
+        <p>支出、入金、振替のそれぞれに、その時点の残高が表示されます。銀行で処理された取引を確定済みにしていけば、まだ確定していない金額と、予定の取引を反映した後の残高がわかります。</p>
+        <ul class="checks">
+          <li>自分の口座間の<strong>振替</strong>は、支出や収入として数えられません</li>
+          <li><strong>返金</strong>は収入ではなく、そのカテゴリの支出を減らします</li>
+          <li><strong>小切手番号とメモ</strong>、控除対象の取引には<strong>控除</strong>タグ</li>
+          <li><strong>支払先の記憶</strong>で、いつものカテゴリを自動で入力</li>
+          <li>アイコンとカラーを選べる<strong>自分だけのカテゴリ</strong></li>
+        </ul>
+      </div>
+      <figure class="cs-figure"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-register-mac-ja.avif"><img src="/applications/clearsum/media/feat-register-mac-ja.jpg" width="1440" height="900" alt="Macの普通預金口座の出納帳。確定済みと未確定の取引、残高の列、上部の各残高が表示されています。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <div class="cs-feature">
+      <div class="cs-copy">
+        <p class="kicker">定期取引とリマインダー</p>
+        <h2><span class="cs-cjk"><span class="cs-ph">請求も給与も、</span><span class="cs-ph">自動で記入。</span></span></h2>
+        <p>家賃、給与、サブスクリプション、毎月の貯蓄口座への振替などは、一度登録するだけ。Clearsumが期日ごとに記入し、予測残高にも前もって反映します。定期取引画面には、ひと月の目安と今後30日間の予定がすべて表示されます。請求を前倒しで記録したり、一時停止して後で再開したりすることもできます。</p>
+        <p>請求で<strong>通知する</strong>をオンにすると、期日当日または期日前に通知が届き、支払い済みにするまで毎日通知が続きます。1回だけのリマインダーや繰り返しのリマインダーも追加できます。</p>
+      </div>
+      <figure class="cs-figure phone"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-recurring-iphone-ja.avif"><img src="/applications/clearsum/media/feat-recurring-iphone-ja.jpg" width="440" height="956" alt="iPhoneの定期取引画面。毎月の支払いと収入が、次回の期日とともに一覧表示されています。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <div class="cs-feature flip">
+      <div class="cs-copy">
+        <p class="kicker">照合</p>
+        <h2><span class="cs-cjk"><span class="cs-ph">明細書と、</span><span class="cs-ph">1円単位まで照合。</span></span></h2>
+        <p>銀行やカードの明細書から締め日と残高を入力し、明細書に載っている取引をひとつずつチェックします。差額がゼロになったら「照合を完了」を選ぶと、照合済みになります。照合済みの取引を後から変更しようとすると、Clearsumが事前に警告します。</p>
+      </div>
+      <figure class="cs-figure"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-reconcile-ipad-ja.avif"><img src="/applications/clearsum/media/feat-reconcile-ipad-ja.jpg" width="1376" height="1032" alt="iPadでの口座の照合。上部に明細書上の終了残高、その下にチェックした取引、差額はゼロ。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <div class="cs-feature">
+      <div class="cs-copy">
+        <p class="kicker">インポート</p>
+        <h2><span class="cs-cjk"><span class="cs-ph">これまでの履歴も、</span><span class="cs-ph">そのまま取り込める。</span></span></h2>
+        <p>Clearsumは、スプレッドシート（CSVまたはExcel）、PDFの明細書、紙の明細書の写真やカメラでのスキャン、銀行のWebサイトからダウンロードしたOFXやQIFのファイルをインポートできます。</p>
+        <p>追加する前に、1行ずつ明細書と照らし合わせてカテゴリを選びます。Clearsumは支払先ごとのカテゴリを次回のために覚え、明細書や写真はお使いのデバイス上で読み取ります。</p>
+        <p class="cs-note">スプレッドシート（CSVまたはExcel）のインポートは無料で、月50行まで。PDF、写真、OFX、QIFのインポートはClearsum Proで使えます。</p>
+      </div>
+      <figure class="cs-figure"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-import-mac-ja.avif"><img src="/applications/clearsum/media/feat-import-mac-ja.jpg" width="780" height="781" alt="Macの「インポートを確認」。PDFの明細書から読み取った行を、支払先、金額、カテゴリとともに確認しています。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <div class="cs-feature flip">
+      <div class="cs-copy">
+        <p class="kicker">推移</p>
+        <h2>お金の行き先が見える。</h2>
+        <p>推移では、収入と支出の比較、カテゴリ別の支出、支払いの多い支払先をグラフで確認できます。無料版では直近7日間または30日間が対象です。Clearsum Proなら、1か月から2年までの期間を選べます。</p>
+      </div>
+      <figure class="cs-figure"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-trends-ipad-ja.avif"><img src="/applications/clearsum/media/feat-trends-ipad-ja.jpg" width="1376" height="1032" alt="iPadの推移。月ごとの収入と支出の棒グラフ、カテゴリ別の支出、主な支払先。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <div class="cs-feature">
+      <div class="cs-copy">
+        <p class="kicker">レポート</p>
+        <h2><span class="cs-cjk"><span class="cs-ph">年末には、</span><span class="cs-ph">税務レポートが完成。</span></span></h2>
+        <p>取引を追加するときに控除対象に設定しておきます。Clearsum Proの税務レポートは、課税年度内に控除対象に設定したすべての取引をカテゴリ別にまとめ、税理士に渡せるPDFやスプレッドシートとして出力します。課税年度は何月からでも始められ、イギリス向けに4月6日開始にもできます。</p>
+        <p class="cs-note">Clearsumは、あなたが控除対象に設定した取引を一覧にします。何が控除対象になるかを判断するものではなく、税務上のアドバイスでもありません。</p>
+      </div>
+      <figure class="cs-figure"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-tax-mac-ja.avif"><img src="/applications/clearsum/media/feat-tax-mac-ja.jpg" width="1440" height="900" alt="Macの税務レポート。控除対象の支出がカテゴリ別にまとめられ、課税年度の合計が表示されています。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <div class="cs-share">
+      <div class="cs-copy">
+        <p class="kicker">パートナー共有</p>
+        <h2><span class="cs-cjk"><span class="cs-ph">一部の口座だけ共有。</span><span class="cs-ph">ほかはプライベートなまま。</span></span></h2>
+        <p>もう1人に見せる口座と、その人が取引を追加・変更できるかどうかを選べます。アクティビティには、パートナーが追加した取引が一覧表示されます。</p>
+        <p>AppleのiCloud共有を使い、2人の間で直接共有されます。Clearsum Proが必要なのは、設定する人だけです。</p>
+      </div>
+      <div class="cs-share-strip">
+        <figure class="cs-figure phone"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-sharing-before-iphone-ja.avif"><img src="/applications/clearsum/media/feat-sharing-before-iphone-ja.jpg" width="440" height="956" loading="lazy" alt="招待前のiPhoneのパートナー共有画面。3つのステップでの仕組みの説明と、パートナーのメールアドレスまたは電話番号の入力欄。" decoding="async"></picture><figcaption>共有前：1人を招待</figcaption></figure>
+        <ol class="cs-share-steps" aria-label="その間に起きること">
+          <li><b>招待を送る</b><span>設定 ▸ パートナー共有で、パートナーのメールアドレスまたは電話番号を入力します。</span></li>
+          <li><b>相手がリンクを開く</b><span>相手はClearsumをインストールし（無料版で大丈夫です）、あなたの招待をタップします。招待を開けるのはその人だけです。</span></li>
+          <li><b>見せる範囲を選ぶ</b><span>口座ごとに「自分のみ」「パートナーは閲覧可能」「パートナーは編集可能」のいずれかを設定します。</span></li>
+          <li><b>相手の画面に共有口座が表示される</b><span>相手の口座リストの「共有元: （あなたの名前）」の下に表示されます。相手の合計に含まれることはありません。</span></li>
+        </ol>
+        <figure class="cs-figure phone"><picture><source type="image/avif" srcset="/applications/clearsum/media/feat-sharing-iphone-ja.avif"><img src="/applications/clearsum/media/feat-sharing-iphone-ja.jpg" width="440" height="956" loading="lazy" alt="パートナーが参加した後のiPhoneのパートナー共有画面。口座ごとに「自分のみ」「パートナーは閲覧可能」「パートナーは編集可能」が設定されています。" decoding="async"></picture><figcaption>共有後：口座ごとに選択</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="cs-band">
+      <h2>Clearsumにはほかにも</h2>
+      <div class="cs-extras">
+        <div><b>カレンダー</b><span>取引を日ごとに、ひと月単位で表示します。</span></div>
+        <div><b>計算機</b><span>ちょっとした計算に。結果はペーパーテープに残り、再利用できます。</span></div>
+        <div><b>テーマ</b><span>ラグーンから常にダークなノワールまで、9種類のカラーテーマ。</span></div>
+        <div><b>アプリロック</b><span>MacではTouch IDまたはパスワード、iPhoneとiPadではFace ID、Touch ID、またはパスコードでClearsumをロックできます。「残高を隠す」をオンにすると、すべての金額がぼかされます。</span></div>
+        <div><b>カテゴリ</b><span>カテゴリの追加、名前の変更、非表示、削除ができ、それぞれにアイコンとカラーを設定できます。</span></div>
+        <div><b>バックアップ</b><span>毎日デバイスにバックアップし、直近30件を保管します。設定から復元できます。</span></div>
+      </div>
+    </div>
+
+    <section class="cs-band" id="mac">
+      <p class="kicker">Mac版Clearsum</p>
+      <h2>Macのために作りました。</h2>
+      <p>MacのClearsumには、セクションバー、メニューバーのコマンド、キーボードショートカット、右クリックメニュー、複数のウインドウがあります。インポートは専用のウインドウで開くので、明細書を確認している間も出納帳を表示したままにできます。</p>
+      <div class="cs-mac">
+        <figure class="cs-figure"><picture><source type="image/avif" srcset="/applications/clearsum/media/mac-menu-ja.avif"><img src="/applications/clearsum/media/mac-menu-ja.jpg" width="1440" height="900" alt="「ファイル」メニューを開いたMacのClearsum。新規支出、新規収入、新規振替、新規ウインドウとそれぞれのショートカットが表示されています。" loading="lazy" decoding="async"></picture></figure>
+        <div>
+          <table class="keys">
+            <thead><tr><th scope="col">ショートカット</th><th scope="col">コマンド</th></tr></thead>
+            <tbody>
+              <tr><td><kbd>⌘</kbd> <kbd>N</kbd></td><td>新規支出</td></tr>
+              <tr><td><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd></td><td>新規収入</td></tr>
+              <tr><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd></td><td>新規ウインドウ</td></tr>
+              <tr><td><kbd>⌘</kbd> <kbd>1</kbd> – <kbd>7</kbd></td><td>口座、定期取引、リマインダー、推移、レポート、計算機、カレンダー</td></tr>
+              <tr><td><kbd>⌘</kbd> <kbd>,</kbd></td><td>設定</td></tr>
+            </tbody>
+          </table>
+          <p class="cs-small">「ファイル」メニューには、ほかに「新規振替」「新規定期取引」「新規リマインダー」「新規口座」「インポート」「すべての口座をエクスポート…」があり、「口座」メニューには「照合…」があります。ショートカットは、キーボードを接続したiPadでも使えます。</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cs-feature">
+      <div class="cs-copy">
+        <p class="kicker">iCloud</p>
+        <h2>あなた自身のiCloudで同期。</h2>
+        <p><strong>iCloudと同期</strong>をオンにすると、Mac、iPhone、iPadで出納帳が同じ内容に保たれます。同期はあなた自身のプライベートなiCloudデータベースを通じて行われ、私たちはアクセスできません。Clearsumのアカウントを作る必要もありません。</p>
+        <p>Clearsum Proを一度購入すれば、同じApple AccountでサインインしているすべてのMac、iPhone、iPadで使えます。</p>
+      </div>
+      <figure class="cs-figure"><picture><source type="image/avif" srcset="/applications/clearsum/media/devices-ja.avif"><img src="/applications/clearsum/media/devices-ja.jpg" width="1440" height="900" alt="同じ口座をMac、iPhone、iPadに並べて表示。残高はすべて一致しています。" loading="lazy" decoding="async"></picture></figure>
+    </div>
+
+    <section class="cs-band" id="privacy">
+      <p class="kicker">プライバシー</p>
+      <h2><span class="cs-cjk"><span class="cs-ph">あなたのお金のことは、</span><span class="cs-ph">誰にも関係ありません。</span><span class="cs-ph">私たちにも。</span></span></h2>
+      <ul class="checks">
+        <li><strong>データの収集なし。</strong>これがApp StoreでのClearsumのプライバシーラベルです。</li>
+        <li><strong>保存先はあなたのデバイス。</strong>同期をオンにした場合は、あなた自身のプライベートなiCloudにも保存されます。私たちには見えません。</li>
+        <li><strong>アカウント登録も、銀行へのログインも不要です。</strong></li>
+        <li><strong>広告、トラッキング、解析、データを収集するサードパーティのコードは一切ありません。</strong>データを販売することもありません。</li>
+        <li><strong>明細書や写真はデバイス上で読み取ります。</strong>アップロードされることはありません。</li>
+        <li><strong>支払いはAppleが処理します。</strong>私たちがお支払い情報を見ることはありません。</li>
+      </ul>
+      <p><a href="/privacy/clearsum/ja/">プライバシーポリシーを読む →</a></p>
+    </section>
+
+    <section class="cs-band" id="pricing">
+      <p class="kicker">価格</p>
+      <h2><span class="cs-cjk"><span class="cs-ph">まずは無料で。</span><span class="cs-ph">必要になったらProを。</span></span></h2>
+      <div class="plans">
+        <div class="plan">
+          <h3>Clearsum</h3>
+          <p class="price">無料</p>
+          <p class="sub">1つの口座に必要な機能がすべてそろっています。</p>
+          <ul class="checks">
+            <li>口座1つ、定期取引3件、リマインダー3件</li>
+            <li>直近7日間または30日間の推移</li>
+            <li>CSVとExcelのインポート（月50行まで）</li>
+            <li>全履歴のCSVエクスポート</li>
+            <li>明細書との照合</li>
+            <li>自分だけのカテゴリと毎日のバックアップ</li>
+            <li>iCloud同期、アプリロック、「残高を隠す」</li>
+            <li>すべてのテーマ、すべての言語、アクセシビリティ</li>
+          </ul>
+        </div>
+        <div class="plan pro">
+          <h3>Clearsum Pro</h3>
+          <p class="price">US$29.99 <small>/年</small></p>
+          <p class="sub">または月額US$3.99。年間プランなら35%以上お得です。</p>
+          <span class="tag">どちらのプランも1か月無料</span>
+          <ul class="checks">
+            <li>口座、定期取引、リマインダーが<strong>無制限</strong></li>
+            <li>1か月から<strong>最長2年</strong>までさかのぼる推移</li>
+            <li><strong>PDFの明細書、写真、OFX、QIF</strong>のインポート（月ごとの上限なし）</li>
+            <li>PDFとスプレッドシートで出力できる年末の<strong>税務レポート</strong></li>
+            <li>1人との<strong>パートナー共有</strong></li>
+          </ul>
+        </div>
+      </div>
+      <p class="cs-small">一度の購入でMac、iPhone、iPadに対応します。価格は米ドル表示です。App Storeではお住まいの国の価格が表示されます。Clearsum Proは自動更新されます。解約は、現在の期間が終了する24時間以上前までにApple Accountの設定で行ってください。</p>
+    </section>
+
+    <section class="cs-band cs-faq" id="faq">
+      <h2>よくある質問</h2>
+    <details>
+      <summary>Clearsumは銀行に接続しますか？</summary>
+      <p>いいえ。Clearsumが銀行のログイン情報を求めたり、お金を移動したりすることはありません。取引は自分で入力するか、銀行の明細書やファイルをインポートします。</p>
+    </details>
+    <details>
+      <summary>私のお金の情報は誰が見られますか？</summary>
+      <p>あなただけです。データはあなたのデバイスにとどまり、同期をオンにした場合はあなた自身のプライベートなiCloudにも保存されますが、私たちはアクセスできません。パートナー共有では、パートナーが見られるのはあなたが共有を選んだ口座だけです。</p>
+    </details>
+    <details>
+      <summary>どのデバイスで使えますか？</summary>
+      <p>macOS 15以降のMac、iOS 18以降のiPhone、iPadOS 18以降のiPadで使えます。</p>
+    </details>
+    <details>
+      <summary>Clearsum Proの支払いをやめるとどうなりますか？</summary>
+      <p>削除されたり非表示になったりするものはなく、引き続きすべてをエクスポートできます。再登録するまで、無料版の上限を超えた項目は読み取り専用になり、古い順に3件を超える定期取引は一時停止します。</p>
+    </details>
+    <details>
+      <summary>データを書き出せますか？</summary>
+      <p>はい、無料でできます。1つの口座またはすべての口座を、全履歴を含むCSVスプレッドシートとしてエクスポートできます。Clearsumは毎日デバイスにバックアップも作成し、直近30件のどれからでも復元できます。</p>
+    </details>
+    <details>
+      <summary>共有相手にもClearsum Proは必要ですか？</summary>
+      <p>いいえ。Clearsum Proが必要なのは、パートナー共有を設定する人だけです。</p>
+    </details>
+    <details>
+      <summary>Clearsumはどの言語に対応していますか？</summary>
+      <p>英語、スペイン語、ポルトガル語（ブラジル）、フランス語、ドイツ語、イタリア語、日本語、韓国語、中国語（繁体字）、中国語（簡体字）に対応しています。</p>
+    </details>
+    <details>
+      <summary>Clearsumは税務ソフトですか？</summary>
+      <p>いいえ。控除対象に設定した取引を一覧にします。何が控除対象になるかを判断したり、税務上のアドバイスをしたりするものではありません。</p>
+    </details>
+      <p style="margin-top:18px"><a href="/support/clearsum/ja/">Clearsumユーザーガイド</a>では、すべての機能を手順を追って説明しています。</p>
+    </section>
+
+    <div class="cs-final">
+      <h2><span class="cs-cjk"><span class="cs-ph">あなたのお金を、</span><span class="cs-ph">くっきりと。</span></span></h2>
+      <p>Mac、iPhone、iPad向けに無料でダウンロードできます。Clearsum Proは1か月間無料で試せます。いつでも解約でき、そのまま無料のClearsumを使い続けられます。</p>
+      <div class="cs-cta"><!--CS-SOON--><p class="cs-soon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>App Storeで近日公開</p><!--/CS-SOON--><!--CS-LIVE <a class="cs-badge" href="https://apps.apple.com/app/idAPP_ID_TODO"><img alt="Download on the App Store" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/ja-jp" height="54"></a> CS-LIVE--><a class="cs-more" href="/support/clearsum/ja/">ユーザーガイドを読む →</a></div>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-info">
+        <p class="label">お問い合わせ</p>
+        <a href="mailto:akavjahcreations@gmail.com">akavjahcreations@gmail.com</a>
+      <p class="addr-label">郵送先住所</p>
+      <p class="addr">Akavjah Creations<br>PO Box 220300<br>Chantilly, VA 20153<br>United States</p>
+      </div>
+      <img class="contact-logo" src="/brand/logo-small.png" alt="Akavjah Creations">
+    </div>
+  </main>
+  <footer class="site">
+    <div class="social"><a href="https://www.instagram.com/akavjahcreations" aria-label="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a><a href="https://youtube.com/@akavjahcreations" aria-label="YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1EWzXR3XZo/" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M14 8h-1.5a2 2 0 0 0-2 2v2H8v2h2.5v6h2v-6H15l.4-2h-2.9v-1.5a.5.5 0 0 1 .5-.5H14z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@akavjah.creations" aria-label="TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M13 7v7.3a2.3 2.3 0 1 1-1.8-2.24V7H13z" fill="currentColor" stroke="none"/><path d="M13 7c.3 1.5 1.5 2.5 3 2.7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    <nav class="langs" aria-label="Languages"><a href="../en/" lang="en" hreflang="en">English</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../ja/" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></nav>
+    <p class="copy">© 2026 Akavjah Creations<sup class="tm">™</sup></p>
+    <p class="tagline">かつての懐疑派が、プロンプトをひとつずつ重ねて作りました。</p>
+  </footer>
+</div>
+</body>
+</html>
