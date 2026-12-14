@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["VUXGTDYR52.akavjah-creations.Clearsum"],
+        "components": [
+          { "/": "/applications/clearsum/open/*", "comment": "Clearsum: In-App Events, ads and shared links (see DeepLink.swift)" },
+          { "/": "/applications/clearsum/open", "comment": "The same without the trailing slash" }
+        ]
+      }
+    ]
+  }
+}
