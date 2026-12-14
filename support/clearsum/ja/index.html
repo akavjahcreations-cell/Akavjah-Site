@@ -435,7 +435,7 @@ mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padd
         <h3>最初の口座を追加する</h3>
         <ol>
           <li><span class="ui">口座</span>に移動し、<span class="ui">口座を追加</span>（+）を選びます。</li>
-          <li><span class="ui">口座名</span>を入力し、普通預金などの<span class="ui">種類</span>を選んで、<span class="ui">通貨</span>を確認します。</li>
+          <li><span class="ui">口座名</span>を入力し、普通預金などの<span class="ui">種類</span>を選んで、<span class="ui">通貨</span>を確認します。通貨はあとから変更できません。</li>
           <li><span class="ui">開始残高</span>の下で、<span class="ui">現在の残高</span>とその<span class="ui">基準日</span>を入力します。口座が残高不足（マイナス）の場合は、マイナス記号を付けて入力します。クレジットカードやローンの場合は、<span class="ui">未払い残高</span>を正の数で入力します。</li>
           <li>必要に応じて<span class="ui">メモ</span>を追加し、<span class="ui">保存</span>を選びます。</li>
         </ol>
@@ -444,6 +444,11 @@ mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padd
           <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-first-account-mac-ja.avif"><img src="/applications/clearsum/media/guide-first-account-mac-ja.jpg" width="1440" height="900" alt="Macの新規口座フォーム。口座名、種類、通貨、開始残高。" loading="lazy" decoding="async"></picture><figcaption>Mac</figcaption></figure>
           <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-first-account-iphone-ja.avif"><img src="/applications/clearsum/media/guide-first-account-iphone-ja.jpg" width="440" height="956" alt="iPhoneの新規口座フォーム。口座名、種類、通貨、開始残高。" loading="lazy" decoding="async"></picture><figcaption>iPhoneとiPad</figcaption></figure>
         </div>
+        <h3>次のステップ</h3>
+        <ul>
+          <li><strong>これまでの履歴がありますか？</strong>スプレッドシート、明細書、写真、銀行のファイルから取り込めます。<a href="#import">取引のインポート</a>をご覧ください。</li>
+          <li><strong>家計をだれかと一緒に管理していますか？</strong>選んだ口座をパートナーと共有できます。<a href="#partner-sharing">パートナー共有</a>をご覧ください。</li>
+        </ul>
         <h3>画面の見かた</h3>
         <div class="os" data-os="mac"><p class="os-label">Mac</p>
           <p>ウインドウ上部のセクションバーにすべてのセクションが並んでいます。<kbd>⌘</kbd> <kbd>1</kbd>から<kbd>⌘</kbd> <kbd>7</kbd>で切り替えられます。設定は、歯車ボタンか<span class="ui">Clearsum ▸ 設定…</span>（<kbd>⌘</kbd> <kbd>,</kbd>）で開きます。</p></div>
@@ -468,6 +473,10 @@ mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padd
         <p>長期の貯蓄口座や昔のローンなど、純資産と利用可能額に含めたくない口座は、口座の設定で<span class="ui">合計に含める</span>をオフにします。複数の口座をまとめて設定するには、合計の下にある<span class="ui">合計に含める口座を選択</span>を選びます。</p>
         <div class="os" data-os="mac"><p class="os-label">Mac</p><p>口座を右クリックして<span class="ui">合計から除外</span>を選ぶこともできます。<span class="ui">合計に含める</span>を選ぶと元に戻ります。</p></div>
         <div class="os" data-os="touch"><p class="os-label">iPhoneとiPad</p><p>口座を長押しして<span class="ui">合計から除外</span>を選ぶこともできます。<span class="ui">合計に含める</span>を選ぶと元に戻ります。</p></div>
+        <h3>通貨</h3>
+        <p>口座ごとに通貨があり、口座を追加するときに150以上の通貨から選べます。お住まいの地域の通貨がいちばん上に表示されます。金額は、その地域の記号と数字の書式で表示されます。</p>
+        <p>複数の通貨の口座がある場合、<strong>利用可能額</strong>と<strong>純資産</strong>は通貨ごとに分けて表示されます。Clearsumが通貨を換算することはありません。<span class="ui">概要</span>には、いちばん多くの口座で使われている通貨が使われます。</p>
+        <p class="tip">ヒント：口座の通貨は、追加したあとで変更できません。変更したいときは、別の通貨で新しい口座を追加し、古い口座をアーカイブしてください。</p>
         <h3>概要</h3>
         <p>口座リストのいちばん上にある<span class="ui">概要</span>には、過去90日間の純資産の推移、利用可能額、各口座、<span class="ui">最近のアクティビティ</span>、30日先までの<span class="ui">今後の予定</span>が表示されます。MacとiPadでは、口座が選択されていないときにも表示されます。口座を選ぶと、その出納帳が開きます。</p>
         <h3><span class="cs-cjk"><span class="cs-ph">口座を編集、</span><span class="cs-ph">アーカイブ、</span><span class="cs-ph">削除する</span></span></h3>

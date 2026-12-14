@@ -435,7 +435,7 @@ mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padd
         <h3>添加你的第一个账户</h3>
         <ol>
           <li>前往<span class="ui">账户</span>，选择<span class="ui">添加账户</span>（+）。</li>
-          <li>输入<span class="ui">账户名称</span>，选择一种<span class="ui">类型</span>（例如支票账户），并确认<span class="ui">货币</span>。</li>
+          <li>输入<span class="ui">账户名称</span>，选择一种<span class="ui">类型</span>（例如支票账户），并确认<span class="ui">货币</span>。账户添加后，货币不能更改。</li>
           <li>在<span class="ui">起始余额</span>下，输入<span class="ui">当前余额</span>及其<span class="ui">截至日期</span>。如果账户已透支，请使用负号。对于信用卡或贷款，请将<span class="ui">欠款金额</span>输入为正数。</li>
           <li>如有需要可添加<span class="ui">备注</span>，然后选择<span class="ui">存储</span>。</li>
         </ol>
@@ -444,6 +444,11 @@ mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padd
           <figure class="shot" data-os="mac"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-first-account-mac-zh.avif"><img src="/applications/clearsum/media/guide-first-account-mac-zh.jpg" width="1440" height="900" alt="Mac 上的新建账户表单，包含账户名称、类型、货币和起始余额。" loading="lazy" decoding="async"></picture><figcaption>在 Mac 上</figcaption></figure>
           <figure class="shot narrow" data-os="touch"><picture><source type="image/avif" srcset="/applications/clearsum/media/guide-first-account-iphone-zh.avif"><img src="/applications/clearsum/media/guide-first-account-iphone-zh.jpg" width="440" height="956" alt="iPhone 上的新建账户表单，包含账户名称、类型、货币和起始余额。" loading="lazy" decoding="async"></picture><figcaption>在 iPhone 和 iPad 上</figcaption></figure>
         </div>
+        <h3>接下来</h3>
+        <ul>
+          <li><strong>已有历史记录？</strong>可以从电子表格、对账单、照片或银行文件导入。请参阅<a href="#import">导入交易</a>。</li>
+          <li><strong>和别人一起管钱？</strong>把你选择的账户共享给伙伴。请参阅<a href="#partner-sharing">伙伴共享</a>。</li>
+        </ul>
         <h3>熟悉界面</h3>
         <div class="os" data-os="mac"><p class="os-label">Mac</p>
           <p>窗口顶部的版块栏列出了所有版块；按 <kbd>⌘</kbd> <kbd>1</kbd> 到 <kbd>⌘</kbd> <kbd>7</kbd> 即可切换。用齿轮按钮或<span class="ui">Clearsum ▸ 设置…</span>（<kbd>⌘</kbd> <kbd>,</kbd>）打开设置。</p></div>
@@ -468,6 +473,10 @@ mark.hit{background:rgba(255,200,92,.28); color:inherit; border-radius:3px; padd
         <p>在账户设置中关闭<span class="ui">计入合计</span>，该账户就不会计入净资产和可用资金，适用于长期储蓄账户或旧贷款等。如需一次设置多个账户，请在合计下方选择<span class="ui">选择计入合计的账户</span>。</p>
         <div class="os" data-os="mac"><p class="os-label">Mac</p><p>也可以右键点按该账户，然后选择<span class="ui">不计入合计</span>。选择<span class="ui">计入合计</span>即可将其重新计入。</p></div>
         <div class="os" data-os="touch"><p class="os-label">iPhone 和 iPad</p><p>也可以按住该账户，然后选择<span class="ui">不计入合计</span>。选择<span class="ui">计入合计</span>即可将其重新计入。</p></div>
+        <h3>货币</h3>
+        <p>每个账户都有自己的货币，在添加账户时从 150 多种货币中选择，你所在地区的货币排在最前面。金额使用当地的符号和数字格式。</p>
+        <p>如果你的账户使用多种货币，<strong>可用资金</strong>和<strong>净资产</strong>会按货币分别显示。Clearsum 绝不会在货币之间换算。<span class="ui">概览</span>使用大多数账户所用的货币。</p>
+        <p class="tip">提示：账户添加后不能更改货币。如需更换，请用另一种货币添加新账户，并将旧账户归档。</p>
         <h3>概览</h3>
         <p>账户列表顶部的<span class="ui">概览</span>显示你过去 90 天的净资产、可用资金、每个账户、<span class="ui">最近动态</span>，以及未来 30 天内<span class="ui">即将到来</span>的项目。在 Mac 和 iPad 上，未选择任何账户时也会显示概览。选择一个账户即可打开它的账本。</p>
         <h3><span class="cs-cjk"><span class="cs-ph">编辑、</span><span class="cs-ph">归档或删除账户</span></span></h3>
